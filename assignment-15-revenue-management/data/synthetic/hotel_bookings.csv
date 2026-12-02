@@ -1,0 +1,1513 @@
+is_synthetic,hotel_id,hotel_name,city,room_type,room_capacity,check_in_date,booking_date,days_left,room_price,reservations,cancellations,cumulative_booked,available_rooms
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-08-17,45,4199.04,2,0,2,64
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-09-01,30,3642.53,6,2,6,60
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-09-10,21,3564.64,3,0,9,57
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-09-17,14,4659.07,5,1,13,53
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-09-24,7,4815.69,8,0,21,45
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-09-28,3,4985.91,6,0,27,39
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-01,2026-09-30,1,3961.43,15,1,41,25
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-08-17,45,8498.0,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-09-01,30,5513.07,1,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-09-10,21,5421.1,4,0,6,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-09-17,14,7134.34,6,1,11,25
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-09-24,7,7078.02,7,0,18,18
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-09-28,3,4998.68,6,1,23,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-01,2026-09-30,1,6859.17,3,0,26,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-08-17,45,8777.78,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-09-01,30,12461.04,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-09-10,21,10309.33,1,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-09-17,14,8916.77,4,0,7,11
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-09-24,7,11832.5,1,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-09-28,3,10616.4,3,0,11,7
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-01,2026-09-30,1,12564.64,3,0,14,4
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-08-20,45,4684.43,2,0,2,64
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-09-04,30,5326.18,3,0,5,61
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-09-13,21,5104.62,7,2,10,56
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-09-20,14,5587.32,6,0,16,50
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-09-27,7,5471.37,7,0,23,43
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-10-01,3,5664.24,9,0,32,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-04,2026-10-03,1,5824.81,7,0,39,27
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-08-20,45,6672.96,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-09-04,30,7318.02,1,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-09-13,21,6396.49,5,0,7,29
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-09-20,14,8604.93,1,0,8,28
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-09-27,7,7500.04,5,0,13,23
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-10-01,3,8269.99,4,0,17,19
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-04,2026-10-03,1,9321.27,7,2,22,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-08-20,45,11338.81,1,1,0,18
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-09-04,30,14299.43,1,1,0,18
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-09-13,21,10690.01,2,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-09-20,14,14961.22,1,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-09-27,7,12144.51,1,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-10-01,3,12076.02,1,0,5,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-04,2026-10-03,1,9714.8,2,0,7,11
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-08-23,45,3503.99,1,0,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-09-07,30,4370.5,4,2,3,63
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-09-16,21,4140.97,5,0,8,58
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-09-23,14,4843.53,5,1,12,54
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-09-30,7,4593.85,4,0,16,50
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-10-04,3,4603.36,19,0,35,31
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-07,2026-10-06,1,5327.07,7,1,41,25
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-08-23,45,5226.73,3,2,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-09-07,30,5472.54,2,0,3,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-09-16,21,6527.01,3,0,6,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-09-23,14,7545.76,2,0,8,28
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-09-30,7,7196.81,5,0,13,23
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-10-04,3,5128.4,4,0,17,19
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-07,2026-10-06,1,5744.62,12,1,28,8
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-08-23,45,8881.16,3,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-09-07,30,9760.08,1,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-09-16,21,9500.12,1,1,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-09-23,14,9921.51,1,0,5,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-09-30,7,9965.04,1,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-10-04,3,9430.76,3,0,9,9
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-07,2026-10-06,1,10900.29,3,0,12,6
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-08-26,45,4121.39,1,0,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-09-10,30,6538.9,1,1,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-09-19,21,6027.77,4,1,4,62
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-09-26,14,4004.3,7,2,9,57
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-10-03,7,7306.03,6,1,14,52
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-10-07,3,4462.13,9,1,22,44
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-10,2026-10-09,1,6473.94,8,1,29,37
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-08-26,45,5888.34,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-09-10,30,8653.91,2,0,3,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-09-19,21,7320.45,1,0,4,32
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-09-26,14,8537.35,5,0,9,27
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-10-03,7,7893.3,3,0,12,24
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-10-07,3,7921.58,7,2,17,19
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-10,2026-10-09,1,8243.4,6,0,23,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-08-26,45,10282.94,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-09-10,30,10977.59,2,1,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-09-19,21,12543.84,2,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-09-26,14,11828.77,1,1,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-10-03,7,12950.65,2,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-10-07,3,10585.24,6,0,12,6
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-10,2026-10-09,1,15638.74,3,1,14,4
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-08-29,45,4516.14,2,1,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-09-13,30,4432.59,3,1,3,63
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-09-22,21,3742.93,6,2,7,59
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-09-29,14,3201.17,5,0,12,54
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-10-06,7,4472.21,9,0,21,45
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-10-10,3,4898.78,11,1,31,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-13,2026-10-12,1,5106.11,8,0,39,27
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-08-29,45,5570.78,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-09-13,30,6724.44,1,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-09-22,21,5935.76,2,0,4,32
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-09-29,14,7632.23,2,0,6,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-10-06,7,5474.74,6,0,12,24
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-10-10,3,7451.23,5,0,17,19
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-13,2026-10-12,1,6449.7,7,1,23,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-08-29,45,7938.84,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-09-13,30,8666.73,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-09-22,21,12182.8,1,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-09-29,14,11037.68,2,0,5,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-10-06,7,10375.23,1,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-10-10,3,11353.61,3,1,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-13,2026-10-12,1,10655.2,2,0,10,8
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-09-01,45,4508.26,2,2,0,66
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-09-16,30,5826.33,2,0,2,64
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-09-25,21,4874.77,7,1,8,58
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-10-02,14,5582.35,3,2,9,57
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-10-09,7,6871.02,6,0,15,51
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-10-13,3,5229.98,16,0,31,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-16,2026-10-15,1,4865.97,8,0,39,27
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-09-01,45,6025.2,2,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-09-16,30,7058.11,2,0,4,32
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-09-25,21,8103.9,7,1,10,26
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-10-02,14,6833.74,3,0,13,23
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-10-09,7,8288.18,3,0,16,20
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-10-13,3,7548.64,5,1,20,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-16,2026-10-15,1,8429.81,7,0,27,9
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-09-01,45,10662.12,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-09-16,30,16386.43,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-09-25,21,10807.86,1,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-10-02,14,13111.22,4,1,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-10-09,7,11341.93,2,1,7,11
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-10-13,3,15657.39,1,1,7,11
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-16,2026-10-15,1,11763.47,1,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-09-04,45,3790.91,1,0,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-09-19,30,4574.51,4,0,5,61
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-09-28,21,4423.51,6,1,10,56
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-10-05,14,5771.92,7,1,16,50
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-10-12,7,4779.46,6,0,22,44
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-10-16,3,5416.99,3,0,25,41
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-19,2026-10-18,1,4093.33,10,1,34,32
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-09-04,45,4823.16,4,1,3,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-09-19,30,5322.71,2,0,5,31
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-09-28,21,7950.83,1,0,6,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-10-05,14,6340.17,8,0,14,22
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-10-12,7,6838.78,3,0,17,19
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-10-16,3,6851.32,4,0,21,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-19,2026-10-18,1,7154.59,3,0,24,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-09-04,45,8485.07,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-09-19,30,9385.21,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-09-28,21,8860.41,2,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-10-05,14,10608.86,1,0,5,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-10-12,7,11680.72,1,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-10-16,3,10718.19,2,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-19,2026-10-18,1,11798.04,1,0,9,9
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-09-07,45,4558.86,1,0,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-09-22,30,4086.34,4,1,4,62
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-10-01,21,5434.35,3,0,7,59
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-10-08,14,4703.39,4,1,10,56
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-10-15,7,5452.79,7,0,17,49
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-10-19,3,4430.06,10,2,25,41
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-22,2026-10-21,1,5166.4,9,1,33,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-09-07,45,5990.71,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-09-22,30,6031.13,1,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-10-01,21,6473.18,1,0,3,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-10-08,14,6064.29,2,0,5,31
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-10-15,7,7313.6,3,0,8,28
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-10-19,3,7521.37,1,0,9,27
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-22,2026-10-21,1,5778.62,4,0,13,23
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-09-07,45,8056.1,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-09-22,30,9128.89,2,1,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-10-01,21,10281.79,3,0,5,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-10-08,14,12555.94,1,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-10-15,7,10436.4,2,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-10-19,3,11086.47,1,0,9,9
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-22,2026-10-21,1,11340.19,4,1,12,6
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-09-10,45,5411.84,4,0,4,62
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-09-25,30,5248.48,2,0,6,60
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-10-04,21,4675.39,7,0,13,53
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-10-11,14,4875.79,9,3,19,47
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-10-18,7,5585.39,12,1,30,36
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-10-22,3,5694.71,6,0,36,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-25,2026-10-24,1,6272.03,20,4,52,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-09-10,45,6136.3,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-09-25,30,7260.21,1,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-10-04,21,9185.77,1,0,3,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-10-11,14,8087.69,3,1,5,31
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-10-18,7,9931.47,3,0,8,28
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-10-22,3,8744.67,5,0,13,23
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-25,2026-10-24,1,8374.88,4,0,17,19
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-09-10,45,11362.63,1,1,0,18
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-09-25,30,11642.82,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-10-04,21,12228.47,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-10-11,14,14963.29,2,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-10-18,7,13831.42,1,0,5,13
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-10-22,3,13324.39,1,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-25,2026-10-24,1,15447.93,2,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-09-13,45,3769.02,1,0,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-09-28,30,4123.8,5,1,5,61
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-10-07,21,3751.85,6,1,10,56
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-10-14,14,4279.52,4,0,14,52
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-10-21,7,5387.6,7,2,19,47
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-10-25,3,5123.47,5,0,24,42
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-28,2026-10-27,1,4904.25,8,0,32,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-09-13,45,5000.98,1,0,1,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-09-28,30,6476.75,1,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-10-07,21,5148.11,4,0,6,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-10-14,14,7602.54,5,0,11,25
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-10-21,7,6959.87,2,0,13,23
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-10-25,3,6475.39,7,0,20,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-28,2026-10-27,1,6822.19,3,1,22,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-09-13,45,11291.0,2,1,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-09-28,30,11796.78,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-10-07,21,11995.3,1,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-10-14,14,11010.69,1,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-10-21,7,11782.27,4,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-10-25,3,11297.44,4,1,11,7
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-28,2026-10-27,1,10333.62,2,0,13,5
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-09-16,45,5283.5,4,2,2,64
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-10-01,30,5568.11,1,0,3,63
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-10-10,21,5219.5,3,0,6,60
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-10-17,14,5165.99,10,2,14,52
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-10-24,7,6452.07,8,0,22,44
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-10-28,3,5962.36,7,0,29,37
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-10-31,2026-10-30,1,6769.77,2,0,31,35
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-09-16,45,7226.97,2,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-10-01,30,7360.31,1,0,3,33
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-10-10,21,9520.28,3,0,6,30
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-10-17,14,8582.36,4,1,9,27
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-10-24,7,7961.83,6,1,14,22
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-10-28,3,6437.93,11,1,24,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-10-31,2026-10-30,1,8864.91,2,0,26,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-09-16,45,11107.16,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-10-01,30,10839.46,1,0,2,16
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-10-10,21,11704.46,1,0,3,15
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-10-17,14,14684.77,1,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-10-24,7,9456.29,5,0,9,9
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-10-28,3,12341.69,4,0,13,5
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-10-31,2026-10-30,1,10690.19,1,0,14,4
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-09-19,45,3945.8,1,0,1,65
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-10-04,30,4231.64,4,0,5,61
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-10-13,21,3858.87,10,1,14,52
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-10-20,14,3499.68,5,2,17,49
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-10-27,7,5074.19,5,1,21,45
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-10-31,3,5595.85,3,0,24,42
+True,HTL-NAG-01,Orange City Grand,Nagpur,Standard,66,2026-11-03,2026-11-02,1,5467.41,7,1,30,36
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-09-19,45,6984.55,2,0,2,34
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-10-04,30,5784.82,2,0,4,32
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-10-13,21,7356.84,4,0,8,28
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-10-20,14,6599.72,3,0,11,25
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-10-27,7,5668.3,5,0,16,20
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-10-31,3,6908.99,4,1,19,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Deluxe,36,2026-11-03,2026-11-02,1,6612.19,8,1,26,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-09-19,45,9762.92,1,0,1,17
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-10-04,30,10957.32,3,0,4,14
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-10-13,21,10782.02,2,0,6,12
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-10-20,14,9791.16,2,0,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-10-27,7,10326.35,1,1,8,10
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-10-31,3,11288.25,1,0,9,9
+True,HTL-NAG-01,Orange City Grand,Nagpur,Suite,18,2026-11-03,2026-11-02,1,8888.57,2,0,11,7
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-08-17,45,6043.01,5,1,4,95
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-09-01,30,8385.62,6,0,10,89
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-09-10,21,8761.18,4,1,13,86
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-09-17,14,5735.99,11,2,22,77
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-09-24,7,6809.06,13,1,34,65
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-09-28,3,9186.23,4,1,37,62
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-01,2026-09-30,1,9872.53,13,1,49,50
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-08-17,45,11720.04,1,0,1,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-09-01,30,11367.19,3,2,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-09-10,21,12438.59,2,0,4,50
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-09-17,14,12323.11,8,1,11,43
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-09-24,7,14587.09,4,0,15,39
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-09-28,3,11414.51,8,1,22,32
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-01,2026-09-30,1,14730.0,11,1,32,22
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-08-17,45,13603.94,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-09-01,30,17616.23,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-09-10,21,16624.78,4,0,6,21
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-09-17,14,17287.8,3,0,9,18
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-09-24,7,22006.46,3,0,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-09-28,3,20480.7,4,0,16,11
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-01,2026-09-30,1,18464.48,5,0,21,6
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-08-20,45,6880.09,5,0,5,94
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-09-04,30,10234.83,4,0,9,90
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-09-13,21,11487.15,5,0,14,85
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-09-20,14,10006.01,12,2,24,75
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-09-27,7,10093.51,10,2,32,67
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-10-01,3,9331.73,7,0,39,60
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-04,2026-10-03,1,8971.11,18,2,55,44
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-08-20,45,11487.7,3,1,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-09-04,30,11330.28,4,2,4,50
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-09-13,21,14061.66,2,1,5,49
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-09-20,14,14693.17,2,0,7,47
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-09-27,7,15118.52,6,2,11,43
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-10-01,3,11394.53,12,0,23,31
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-04,2026-10-03,1,16977.42,3,0,26,28
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-08-20,45,18042.28,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-09-04,30,20668.17,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-09-13,21,22630.83,2,1,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-09-20,14,22148.35,1,0,4,23
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-09-27,7,22871.35,1,0,5,22
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-10-01,3,23090.74,2,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-04,2026-10-03,1,20023.8,7,1,13,14
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-08-23,45,7853.64,4,0,4,95
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-09-07,30,8468.53,5,2,7,92
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-09-16,21,8141.12,7,1,13,86
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-09-23,14,8398.84,14,1,26,73
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-09-30,7,8425.4,14,1,39,60
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-10-04,3,7919.9,8,1,46,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-07,2026-10-06,1,8039.11,14,1,59,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-08-23,45,9776.03,1,0,1,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-09-07,30,9989.06,2,1,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-09-16,21,11351.8,4,1,5,49
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-09-23,14,14276.02,8,1,12,42
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-09-30,7,14636.27,3,1,14,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-10-04,3,13312.08,1,0,15,39
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-07,2026-10-06,1,10750.3,5,0,20,34
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-08-23,45,17574.54,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-09-07,30,15612.56,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-09-16,21,20722.71,1,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-09-23,14,19662.45,6,0,9,18
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-09-30,7,15932.5,1,0,10,17
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-10-04,3,19524.26,6,0,16,11
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-07,2026-10-06,1,22654.08,4,0,20,7
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-08-26,45,10898.09,1,0,1,98
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-09-10,30,6770.76,13,0,14,85
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-09-19,21,8170.18,6,1,19,80
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-09-26,14,10583.18,9,2,26,73
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-10-03,7,11852.68,10,1,35,64
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-10-07,3,9012.47,20,0,55,44
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-10,2026-10-09,1,11384.64,4,0,59,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-08-26,45,12633.52,1,0,1,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-09-10,30,14891.47,3,1,3,51
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-09-19,21,15602.73,1,0,4,50
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-09-26,14,16625.96,2,1,5,49
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-10-03,7,13766.03,1,0,6,48
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-10-07,3,15041.42,8,1,13,41
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-10,2026-10-09,1,17154.63,4,0,17,37
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-08-26,45,22341.39,3,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-09-10,30,22477.64,1,0,4,23
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-09-19,21,21161.04,2,0,6,21
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-09-26,14,25942.72,1,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-10-03,7,29746.16,3,0,10,17
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-10-07,3,24087.77,2,0,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-10,2026-10-09,1,24295.25,3,1,14,13
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-08-29,45,8223.17,1,0,1,98
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-09-13,30,8900.54,4,1,4,95
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-09-22,21,8966.66,7,0,11,88
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-09-29,14,8143.62,14,3,22,77
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-10-06,7,10167.09,9,1,30,69
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-10-10,3,9911.32,2,1,31,68
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-13,2026-10-12,1,9236.81,12,1,42,57
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-08-29,45,12854.84,1,1,0,54
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-09-13,30,12283.14,2,0,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-09-22,21,11430.94,4,1,5,49
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-09-29,14,9863.1,2,2,5,49
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-10-06,7,11333.33,7,0,12,42
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-10-10,3,12814.78,2,0,14,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-13,2026-10-12,1,17922.97,3,2,15,39
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-08-29,45,14910.55,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-09-13,30,15003.11,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-09-22,21,19911.13,1,1,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-09-29,14,21113.09,5,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-10-06,7,22455.87,1,0,8,19
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-10-10,3,22475.93,1,0,9,18
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-13,2026-10-12,1,21282.58,3,0,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-09-01,45,8739.33,3,1,2,97
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-09-16,30,9370.09,3,1,4,95
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-09-25,21,10109.73,6,0,10,89
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-10-02,14,9845.93,13,1,22,77
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-10-09,7,8629.79,12,1,33,66
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-10-13,3,11045.81,13,0,46,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-16,2026-10-15,1,9274.2,14,0,60,39
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-09-01,45,13146.04,4,1,3,51
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-09-16,30,13224.44,4,0,7,47
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-09-25,21,13616.52,5,0,12,42
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-10-02,14,15990.55,3,1,14,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-10-09,7,14426.78,7,1,20,34
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-10-13,3,12110.45,10,0,30,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-16,2026-10-15,1,16888.47,6,0,36,18
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-09-01,45,20089.51,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-09-16,30,25978.02,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-09-25,21,22647.4,1,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-10-02,14,24944.2,1,0,4,23
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-10-09,7,28548.05,3,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-10-13,3,23818.1,1,0,8,19
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-16,2026-10-15,1,20922.38,3,0,11,16
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-09-04,45,7887.2,3,0,3,96
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-09-19,30,9951.39,5,1,7,92
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-09-28,21,8207.32,8,2,13,86
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-10-05,14,7067.96,7,0,20,79
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-10-12,7,7630.34,9,2,27,72
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-10-16,3,8352.46,9,0,36,63
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-19,2026-10-18,1,9979.96,12,0,48,51
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-09-04,45,13368.32,1,0,1,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-09-19,30,9314.01,1,1,1,53
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-09-28,21,12870.94,7,1,7,47
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-10-05,14,11960.04,3,0,10,44
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-10-12,7,12476.86,4,0,14,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-10-16,3,14152.26,8,0,22,32
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-19,2026-10-18,1,12672.1,7,0,29,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-09-04,45,19024.15,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-09-19,30,15110.18,2,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-09-28,21,19804.82,5,0,8,19
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-10-05,14,18798.86,5,0,13,14
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-10-12,7,18211.9,4,1,16,11
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-10-16,3,16563.03,3,0,19,8
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-19,2026-10-18,1,24363.57,1,1,19,8
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-09-07,45,7174.53,4,2,2,97
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-09-22,30,7757.47,5,0,7,92
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-10-01,21,8602.47,11,2,16,83
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-10-08,14,8555.22,11,0,27,72
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-10-15,7,6985.47,10,0,37,62
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-10-19,3,7827.81,12,1,48,51
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-22,2026-10-21,1,8289.87,14,0,62,37
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-09-07,45,10402.04,3,1,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-09-22,30,9363.23,1,1,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-10-01,21,12133.05,5,0,7,47
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-10-08,14,10994.27,9,1,15,39
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-10-15,7,10274.97,6,0,21,33
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-10-19,3,11054.28,6,1,26,28
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-22,2026-10-21,1,13070.84,9,1,34,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-09-07,45,17672.29,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-09-22,30,18006.38,2,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-10-01,21,15316.26,1,0,4,23
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-10-08,14,17245.56,3,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-10-15,7,19698.75,3,0,10,17
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-10-19,3,19015.15,2,0,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-22,2026-10-21,1,23028.64,2,0,14,13
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-09-10,45,7766.29,1,0,1,98
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-09-25,30,9078.06,7,1,7,92
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-10-04,21,8829.68,5,0,12,87
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-10-11,14,12276.52,8,3,17,82
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-10-18,7,10920.1,7,0,24,75
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-10-22,3,8609.7,14,1,37,62
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-25,2026-10-24,1,10891.9,24,3,58,41
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-09-10,45,12304.24,2,0,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-09-25,30,10402.62,7,1,8,46
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-10-04,21,14921.6,2,0,10,44
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-10-11,14,12358.33,4,1,13,41
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-10-18,7,15799.17,5,1,17,37
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-10-22,3,17911.36,6,2,21,33
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-25,2026-10-24,1,14552.9,5,0,26,28
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-09-10,45,22765.49,2,1,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-09-25,30,20884.1,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-10-04,21,24481.72,3,0,5,22
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-10-11,14,21765.26,2,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-10-18,7,21972.88,1,0,8,19
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-10-22,3,21782.1,4,0,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-25,2026-10-24,1,26808.01,5,0,17,10
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-09-13,45,8273.33,3,0,3,96
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-09-28,30,7290.75,7,1,9,90
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-10-07,21,7300.32,9,2,16,83
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-10-14,14,9521.22,8,1,23,76
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-10-21,7,8609.58,8,2,29,70
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-10-25,3,8128.3,13,3,39,60
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-28,2026-10-27,1,7832.3,14,0,53,46
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-09-13,45,10153.3,2,0,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-09-28,30,9452.61,2,1,3,51
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-10-07,21,11621.33,7,1,9,45
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-10-14,14,10739.94,5,0,14,40
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-10-21,7,12969.05,8,1,21,33
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-10-25,3,13623.42,2,0,23,31
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-28,2026-10-27,1,11299.93,13,2,34,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-09-13,45,21158.5,3,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-09-28,30,20012.73,1,0,4,23
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-10-07,21,21171.27,4,1,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-10-14,14,21630.46,5,0,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-10-21,7,27115.75,1,0,13,14
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-10-25,3,19877.97,1,0,14,13
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-28,2026-10-27,1,23262.82,1,0,15,12
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-09-16,45,7653.27,6,2,4,95
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-10-01,30,11699.78,3,1,6,93
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-10-10,21,9884.36,8,0,14,85
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-10-17,14,9336.21,11,2,23,76
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-10-24,7,10420.43,8,0,31,68
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-10-28,3,10670.09,15,1,45,54
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-10-31,2026-10-30,1,11145.08,13,1,57,42
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-09-16,45,13163.99,2,0,2,52
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-10-01,30,10684.77,5,0,7,47
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-10-10,21,13132.16,6,0,13,41
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-10-17,14,12902.23,4,0,17,37
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-10-24,7,16473.59,5,0,22,32
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-10-28,3,17147.8,4,0,26,28
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-10-31,2026-10-30,1,13293.57,8,1,33,21
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-09-16,45,20912.84,1,0,1,26
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-10-01,30,20456.36,1,0,2,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-10-10,21,24525.98,1,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-10-17,14,22297.98,3,1,5,22
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-10-24,7,21914.93,2,0,7,20
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-10-28,3,25901.33,5,1,11,16
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-10-31,2026-10-30,1,28695.11,3,0,14,13
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-09-19,45,7204.27,1,0,1,98
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-10-04,30,6835.52,7,1,7,92
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-10-13,21,9215.68,9,0,16,83
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-10-20,14,7457.17,8,0,24,75
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-10-27,7,8002.39,10,0,34,65
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-10-31,3,9663.5,13,2,45,54
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Standard,99,2026-11-03,2026-11-02,1,10413.07,13,1,57,42
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-09-19,45,11258.58,5,1,4,50
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-10-04,30,10901.75,3,0,7,47
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-10-13,21,12950.47,5,0,12,42
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-10-20,14,15488.7,10,0,22,32
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-10-27,7,12466.63,10,3,29,25
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-10-31,3,11695.3,11,1,39,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Deluxe,54,2026-11-03,2026-11-02,1,14667.02,5,1,43,11
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-09-19,45,15038.96,1,1,0,27
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-10-04,30,17890.31,3,0,3,24
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-10-13,21,15833.51,5,0,8,19
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-10-20,14,19442.26,2,1,9,18
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-10-27,7,19051.8,5,2,12,15
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-10-31,3,17937.84,3,0,15,12
+True,HTL-BOM-02,Marine Bay Suites,Mumbai,Suite,27,2026-11-03,2026-11-02,1,21645.86,4,1,18,9
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-08-17,45,7194.44,4,2,2,86
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-09-01,30,7449.57,7,1,8,80
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-09-10,21,6979.43,5,1,12,76
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-09-17,14,7112.18,7,0,19,69
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-09-24,7,7397.57,11,0,30,58
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-09-28,3,7962.58,12,0,42,46
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-01,2026-09-30,1,8845.58,12,1,53,35
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-08-17,45,9090.56,2,0,2,46
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-09-01,30,8891.55,3,0,5,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-09-10,21,14035.42,2,0,7,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-09-17,14,10950.45,3,0,10,38
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-09-24,7,11250.88,5,0,15,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-09-28,3,8963.29,10,0,25,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-01,2026-09-30,1,12306.23,2,0,27,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-08-17,45,12408.52,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-09-01,30,15427.32,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-09-10,21,21790.03,1,0,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-09-17,14,16599.53,2,0,5,19
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-09-24,7,15943.71,4,1,8,16
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-09-28,3,13984.14,5,0,13,11
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-01,2026-09-30,1,20743.17,4,0,17,7
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-08-20,45,9819.09,1,0,1,87
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-09-04,30,8004.55,4,1,4,84
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-09-13,21,7293.32,4,0,8,80
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-09-20,14,7062.69,8,1,15,73
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-09-27,7,8885.58,6,1,20,68
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-10-01,3,6759.58,17,1,36,52
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-04,2026-10-03,1,11287.91,7,1,42,46
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-08-20,45,14040.6,1,0,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-09-04,30,9506.35,2,0,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-09-13,21,12339.6,4,0,7,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-09-20,14,11496.44,4,0,11,37
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-09-27,7,16142.97,5,0,16,32
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-10-01,3,13793.14,4,0,20,28
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-04,2026-10-03,1,15218.44,3,0,23,25
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-08-20,45,17871.01,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-09-04,30,22110.36,1,1,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-09-13,21,22167.27,3,1,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-09-20,14,18366.13,1,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-09-27,7,19232.78,9,0,13,11
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-10-01,3,21304.97,1,0,14,10
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-04,2026-10-03,1,22174.52,3,0,17,7
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-08-23,45,8196.13,1,0,1,87
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-09-07,30,5896.94,5,1,5,83
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-09-16,21,6823.13,7,0,12,76
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-09-23,14,9955.31,4,0,16,72
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-09-30,7,6583.88,11,0,27,61
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-10-04,3,7089.6,21,1,47,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-07,2026-10-06,1,7448.71,8,0,55,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-08-23,45,9874.02,1,0,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-09-07,30,12207.25,2,0,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-09-16,21,11293.19,4,0,7,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-09-23,14,10754.4,2,1,8,40
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-09-30,7,11776.89,5,0,13,35
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-10-04,3,11290.26,4,0,17,31
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-07,2026-10-06,1,9393.27,10,1,26,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-08-23,45,14294.95,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-09-07,30,13642.57,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-09-16,21,18994.9,4,1,5,19
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-09-23,14,16271.65,1,0,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-09-30,7,25764.08,1,0,7,17
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-10-04,3,14805.23,1,0,8,16
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-07,2026-10-06,1,18037.34,1,0,9,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-08-26,45,7412.97,3,1,2,86
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-09-10,30,9071.8,3,0,5,83
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-09-19,21,8392.15,8,0,13,75
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-09-26,14,10304.37,2,0,15,73
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-10-03,7,8709.94,11,0,26,62
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-10-07,3,9607.68,11,0,37,51
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-10,2026-10-09,1,8351.58,10,2,45,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-08-26,45,9858.86,2,0,2,46
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-09-10,30,11899.58,2,0,4,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-09-19,21,9602.34,7,1,10,38
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-09-26,14,13029.87,5,0,15,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-10-03,7,12029.41,5,1,19,29
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-10-07,3,12936.29,7,0,26,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-10,2026-10-09,1,11027.39,7,0,33,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-08-26,45,21702.69,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-09-10,30,20129.45,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-09-19,21,19695.24,2,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-09-26,14,21896.54,2,0,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-10-03,7,18208.62,2,0,8,16
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-10-07,3,19382.49,6,1,13,11
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-10,2026-10-09,1,20531.19,1,0,14,10
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-08-29,45,6996.73,3,0,3,85
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-09-13,30,5184.21,5,0,8,80
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-09-22,21,7438.19,6,2,12,76
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-09-29,14,7480.58,6,0,18,70
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-10-06,7,6472.36,11,2,27,61
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-10-10,3,6941.81,8,0,35,53
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-13,2026-10-12,1,7525.83,9,0,44,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-08-29,45,8362.03,3,2,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-09-13,30,9456.65,3,0,4,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-09-22,21,9173.19,6,0,10,38
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-09-29,14,8288.67,6,1,15,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-10-06,7,9382.28,7,0,22,26
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-10-10,3,11526.26,11,0,33,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-13,2026-10-12,1,9944.41,11,1,43,5
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-08-29,45,13764.4,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-09-13,30,17122.81,3,1,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-09-22,21,17382.65,1,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-09-29,14,19893.83,2,0,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-10-06,7,18573.53,1,0,7,17
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-10-10,3,15305.13,6,0,13,11
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-13,2026-10-12,1,15895.21,1,0,14,10
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-09-01,45,9401.79,2,1,1,87
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-09-16,30,8428.06,8,1,8,80
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-09-25,21,10655.75,4,0,12,76
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-10-02,14,9051.11,10,1,21,67
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-10-09,7,9560.51,5,0,26,62
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-10-13,3,9245.4,11,1,36,52
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-16,2026-10-15,1,8456.72,1,0,37,51
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-09-01,45,12647.51,1,0,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-09-16,30,14271.25,2,0,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-09-25,21,11339.48,5,1,7,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-10-02,14,14730.77,2,0,9,39
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-10-09,7,13429.44,7,1,15,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-10-13,3,16065.5,7,0,22,26
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-16,2026-10-15,1,14772.99,6,0,28,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-09-01,45,17378.89,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-09-16,30,22548.58,1,1,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-09-25,21,19186.91,2,1,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-10-02,14,22469.12,2,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-10-09,7,20320.47,2,0,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-10-13,3,21305.52,3,0,9,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-16,2026-10-15,1,23173.42,7,0,16,8
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-09-04,45,5983.46,1,0,1,87
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-09-19,30,6026.37,1,0,2,86
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-09-28,21,7246.5,2,0,4,84
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-10-05,14,7008.25,8,1,11,77
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-10-12,7,7906.26,6,2,15,73
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-10-16,3,8981.46,16,4,27,61
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-19,2026-10-18,1,7055.74,15,2,40,48
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-09-04,45,9635.88,1,0,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-09-19,30,9756.94,5,1,5,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-09-28,21,10785.09,6,0,11,37
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-10-05,14,9182.47,3,0,14,34
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-10-12,7,10757.65,7,1,20,28
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-10-16,3,10133.78,5,1,24,24
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-19,2026-10-18,1,10557.22,6,0,30,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-09-04,45,13845.44,1,1,0,24
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-09-19,30,15674.54,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-09-28,21,14633.19,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-10-05,14,15499.51,5,0,7,17
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-10-12,7,18634.01,1,0,8,16
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-10-16,3,22385.73,3,2,9,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-19,2026-10-18,1,15917.36,4,1,12,12
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-09-07,45,6167.94,2,0,2,86
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-09-22,30,9447.31,3,0,5,83
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-10-01,21,7984.12,4,0,9,79
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-10-08,14,7619.71,9,0,18,70
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-10-15,7,8573.02,8,0,26,62
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-10-19,3,8781.14,13,3,36,52
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-22,2026-10-21,1,9284.4,9,0,45,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-09-07,45,10119.47,2,1,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-09-22,30,10488.87,2,0,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-10-01,21,10531.18,2,0,5,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-10-08,14,11050.19,4,0,9,39
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-10-15,7,10816.17,5,0,14,34
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-10-19,3,12410.29,5,1,18,30
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-22,2026-10-21,1,11558.75,9,2,25,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-09-07,45,15740.22,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-09-22,30,14884.71,2,1,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-10-01,21,18795.07,2,1,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-10-08,14,17948.79,1,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-10-15,7,17130.74,2,1,5,19
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-10-19,3,18808.57,2,1,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-22,2026-10-21,1,21556.62,2,0,8,16
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-09-10,45,7748.49,1,0,1,87
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-09-25,30,9808.71,5,1,5,83
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-10-04,21,9932.65,5,1,9,79
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-10-11,14,10164.86,4,0,13,75
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-10-18,7,7369.5,13,0,26,62
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-10-22,3,9187.21,8,0,34,54
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-25,2026-10-24,1,9440.81,12,2,44,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-09-10,45,11520.69,3,0,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-09-25,30,16307.77,1,0,4,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-10-04,21,11987.05,3,0,7,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-10-11,14,11490.81,6,0,13,35
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-10-18,7,13101.01,6,2,17,31
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-10-22,3,14122.94,9,1,25,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-25,2026-10-24,1,12304.97,5,0,30,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-09-10,45,19205.15,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-09-25,30,19013.45,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-10-04,21,22332.72,1,0,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-10-11,14,19553.24,1,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-10-18,7,18003.17,2,0,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-10-22,3,23435.29,4,1,9,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-25,2026-10-24,1,18149.17,3,0,12,12
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-09-13,45,6048.23,3,1,2,86
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-09-28,30,7274.24,3,0,5,83
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-10-07,21,7584.71,8,2,11,77
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-10-14,14,10447.55,8,0,19,69
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-10-21,7,5978.54,11,1,29,59
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-10-25,3,8036.88,7,0,36,52
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-28,2026-10-27,1,7623.22,14,0,50,38
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-09-13,45,7703.85,1,0,1,47
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-09-28,30,13927.44,3,1,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-10-07,21,11772.71,2,1,4,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-10-14,14,9405.93,7,2,9,39
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-10-21,7,8543.47,7,1,15,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-10-25,3,10366.47,3,0,18,30
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-28,2026-10-27,1,10781.28,7,1,24,24
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-09-13,45,15398.6,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-09-28,30,16119.05,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-10-07,21,16761.11,1,0,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-10-14,14,17144.87,1,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-10-21,7,20465.15,5,0,9,15
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-10-25,3,19406.61,9,1,17,7
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-28,2026-10-27,1,17454.17,3,0,20,4
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-09-16,45,8038.52,5,0,5,83
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-10-01,30,7111.7,3,0,8,80
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-10-10,21,8134.62,8,1,15,73
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-10-17,14,9063.5,10,0,25,63
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-10-24,7,8155.47,14,1,38,50
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-10-28,3,8008.95,10,1,47,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-10-31,2026-10-30,1,7818.33,10,1,56,32
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-09-16,45,12388.98,3,1,2,46
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-10-01,30,12829.82,1,0,3,45
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-10-10,21,16502.26,2,1,4,44
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-10-17,14,10792.73,1,0,5,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-10-24,7,16448.37,6,1,10,38
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-10-28,3,12461.38,6,1,15,33
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-10-31,2026-10-30,1,13670.74,7,0,22,26
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-09-16,45,17373.82,2,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-10-01,30,18235.14,1,0,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-10-10,21,21332.06,1,0,4,20
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-10-17,14,20509.27,3,0,7,17
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-10-24,7,19504.6,3,0,10,14
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-10-28,3,19195.08,3,0,13,11
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-10-31,2026-10-30,1,22882.32,4,0,17,7
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-09-19,45,5942.46,3,1,2,86
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-10-04,30,8180.12,3,2,3,85
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-10-13,21,9071.27,8,1,10,78
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-10-20,14,6881.71,7,1,16,72
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-10-27,7,7753.76,17,3,30,58
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-10-31,3,7407.2,8,1,37,51
+True,HTL-DEL-03,Connaught Residency,Delhi,Standard,88,2026-11-03,2026-11-02,1,8329.0,14,1,50,38
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-09-19,45,9899.22,6,1,5,43
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-10-04,30,9958.66,2,1,6,42
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-10-13,21,11581.58,1,0,7,41
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-10-20,14,11003.39,6,0,13,35
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-10-27,7,11313.16,3,0,16,32
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-10-31,3,11540.66,4,1,19,29
+True,HTL-DEL-03,Connaught Residency,Delhi,Deluxe,48,2026-11-03,2026-11-02,1,9908.55,7,1,25,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-09-19,45,16868.6,1,1,0,24
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-10-04,30,16477.65,1,0,1,23
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-10-13,21,19248.26,1,0,2,22
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-10-20,14,13734.97,1,0,3,21
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-10-27,7,14192.77,3,0,6,18
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-10-31,3,20649.03,3,1,8,16
+True,HTL-DEL-03,Connaught Residency,Delhi,Suite,24,2026-11-03,2026-11-02,1,19725.29,6,0,14,10
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-08-17,45,5364.53,1,0,1,81
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-09-01,30,6482.54,4,0,5,77
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-09-10,21,6872.71,4,0,9,73
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-09-17,14,7651.67,6,0,15,67
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-09-24,7,8497.29,11,0,26,56
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-09-28,3,9105.99,7,1,32,50
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-01,2026-09-30,1,9971.39,8,0,40,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-08-17,45,9231.15,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-09-01,30,9279.84,1,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-09-10,21,8574.38,1,0,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-09-17,14,9747.9,4,0,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-09-24,7,10891.38,5,0,12,33
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-09-28,3,11590.94,6,0,18,27
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-01,2026-09-30,1,10146.3,8,0,26,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-08-17,45,15400.89,1,1,0,22
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-09-01,30,16475.95,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-09-10,21,15046.12,4,1,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-09-17,14,16061.67,2,0,6,16
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-09-24,7,17292.37,2,0,8,14
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-09-28,3,11593.12,4,0,12,10
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-01,2026-09-30,1,15211.67,1,0,13,9
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-08-20,45,8121.61,2,1,1,81
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-09-04,30,7900.2,1,0,2,80
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-09-13,21,8937.66,6,1,7,75
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-09-20,14,8516.1,3,1,9,73
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-09-27,7,10247.2,7,2,14,68
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-10-01,3,7984.63,15,0,29,53
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-04,2026-10-03,1,8329.26,11,2,38,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-08-20,45,10464.87,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-09-04,30,12734.43,2,0,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-09-13,21,14374.09,3,1,5,40
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-09-20,14,12399.24,2,0,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-09-27,7,11292.01,6,1,12,33
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-10-01,3,11946.05,4,0,16,29
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-04,2026-10-03,1,13410.44,7,0,23,22
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-08-20,45,15207.28,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-09-04,30,17386.37,2,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-09-13,21,17842.73,1,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-09-20,14,19316.14,1,0,5,17
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-09-27,7,18837.47,2,0,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-10-01,3,17578.34,4,0,11,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-04,2026-10-03,1,19233.53,1,0,12,10
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-08-23,45,6022.56,3,0,3,79
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-09-07,30,6161.49,4,1,6,76
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-09-16,21,5774.05,5,0,11,71
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-09-23,14,7543.49,8,1,18,64
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-09-30,7,6803.02,12,2,28,54
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-10-04,3,6590.4,10,2,36,46
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-07,2026-10-06,1,6517.14,13,0,49,33
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-08-23,45,8404.63,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-09-07,30,10257.05,1,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-09-16,21,12350.62,1,0,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-09-23,14,9677.28,5,1,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-09-30,7,12641.96,4,0,11,34
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-10-04,3,9333.75,4,0,15,30
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-07,2026-10-06,1,10217.38,6,1,20,25
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-08-23,45,12942.32,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-09-07,30,14071.82,1,0,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-09-16,21,20101.15,1,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-09-23,14,18262.34,4,0,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-09-30,7,16284.4,3,1,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-10-04,3,15797.88,4,0,13,9
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-07,2026-10-06,1,15739.6,3,0,16,6
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-08-26,45,6993.31,4,1,3,79
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-09-10,30,7810.51,2,0,5,77
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-09-19,21,8922.86,7,2,10,72
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-09-26,14,7743.37,8,0,18,64
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-10-03,7,9059.31,5,0,23,59
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-10-07,3,8599.74,8,1,30,52
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-10,2026-10-09,1,9003.09,13,1,42,40
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-08-26,45,10830.59,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-09-10,30,13128.43,1,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-09-19,21,11626.89,2,0,4,41
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-09-26,14,15222.37,3,0,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-10-03,7,12301.03,5,0,12,33
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-10-07,3,15160.95,2,0,14,31
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-10,2026-10-09,1,12628.56,6,1,19,26
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-08-26,45,17162.8,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-09-10,30,16797.19,1,0,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-09-19,21,17672.3,2,1,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-09-26,14,20849.43,1,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-10-03,7,20982.12,2,0,6,16
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-10-07,3,19194.31,3,0,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-10,2026-10-09,1,22900.17,2,0,11,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-08-29,45,5441.53,4,0,4,78
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-09-13,30,7013.38,2,0,6,76
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-09-22,21,5294.38,8,1,13,69
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-09-29,14,4807.78,12,1,24,58
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-10-06,7,7491.37,5,0,29,53
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-10-10,3,7023.79,11,1,39,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-13,2026-10-12,1,6830.63,9,2,46,36
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-08-29,45,8136.45,4,1,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-09-13,30,8199.2,1,1,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-09-22,21,8115.75,9,0,12,33
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-09-29,14,10084.3,4,1,15,30
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-10-06,7,12308.84,4,0,19,26
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-10-10,3,10155.34,4,0,23,22
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-13,2026-10-12,1,11834.93,3,0,26,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-08-29,45,14650.09,3,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-09-13,30,13721.52,1,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-09-22,21,16580.2,1,0,5,17
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-09-29,14,13800.76,1,0,6,16
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-10-06,7,15499.17,1,0,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-10-10,3,15702.33,10,0,17,5
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-13,2026-10-12,1,15045.47,1,0,18,4
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-09-01,45,7262.18,3,0,3,79
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-09-16,30,7271.47,3,0,6,76
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-09-25,21,7268.09,9,1,14,68
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-10-02,14,7692.72,8,2,20,62
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-10-09,7,8209.26,7,0,27,55
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-10-13,3,9234.98,8,2,33,49
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-16,2026-10-15,1,8839.06,8,0,41,41
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-09-01,45,11396.75,2,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-09-16,30,12284.44,1,1,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-09-25,21,9718.21,5,0,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-10-02,14,12605.29,2,0,9,36
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-10-09,7,12511.84,4,0,13,32
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-10-13,3,12593.99,4,1,16,29
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-16,2026-10-15,1,10783.4,6,0,22,23
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-09-01,45,22205.34,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-09-16,30,17550.83,1,0,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-09-25,21,20434.12,2,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-10-02,14,22102.03,1,0,5,17
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-10-09,7,19988.83,3,0,8,14
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-10-13,3,23878.78,3,0,11,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-16,2026-10-15,1,17635.28,2,0,13,9
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-09-04,45,5591.73,2,0,2,80
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-09-19,30,6115.88,4,0,6,76
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-09-28,21,6726.59,4,0,10,72
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-10-05,14,6153.47,7,1,16,66
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-10-12,7,6387.03,10,3,23,59
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-10-16,3,7847.66,7,1,29,53
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-19,2026-10-18,1,7999.69,8,1,36,46
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-09-04,45,8923.17,2,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-09-19,30,9293.16,2,1,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-09-28,21,10336.5,5,0,8,37
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-10-05,14,9397.5,8,1,15,30
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-10-12,7,10492.05,5,1,19,26
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-10-16,3,11829.26,2,0,21,24
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-19,2026-10-18,1,11050.62,3,1,23,22
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-09-04,45,15608.89,3,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-09-19,30,18771.08,1,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-09-28,21,12249.14,3,0,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-10-05,14,17375.88,2,0,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-10-12,7,18001.28,1,0,10,12
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-10-16,3,14334.73,1,0,11,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-19,2026-10-18,1,13268.3,1,0,12,10
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-09-07,45,5903.32,1,0,1,81
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-09-22,30,7374.81,4,0,5,77
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-10-01,21,6792.88,5,1,9,73
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-10-08,14,7449.91,11,1,19,63
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-10-15,7,6167.44,10,1,28,54
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-10-19,3,6973.43,7,0,35,47
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-22,2026-10-21,1,9433.19,6,1,40,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-09-07,45,6860.07,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-09-22,30,10076.14,1,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-10-01,21,11094.3,1,0,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-10-08,14,7696.77,4,0,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-10-15,7,11487.66,5,1,11,34
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-10-19,3,7959.77,8,2,17,28
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-22,2026-10-21,1,8946.39,13,2,28,17
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-09-07,45,12072.63,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-09-22,30,17634.01,2,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-10-01,21,11866.81,2,0,5,17
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-10-08,14,12889.51,2,0,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-10-15,7,19480.24,2,0,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-10-19,3,18420.91,4,0,13,9
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-22,2026-10-21,1,19088.63,2,1,14,8
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-09-10,45,7888.21,1,1,0,82
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-09-25,30,9307.77,2,0,2,80
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-10-04,21,8777.17,5,0,7,75
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-10-11,14,8641.77,6,0,13,69
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-10-18,7,8811.11,14,2,25,57
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-10-22,3,9108.01,6,0,31,51
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-25,2026-10-24,1,7461.07,16,1,46,36
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-09-10,45,10752.63,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-09-25,30,11951.02,2,1,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-10-04,21,13670.36,3,0,5,40
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-10-11,14,14723.91,3,0,8,37
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-10-18,7,16848.98,4,0,12,33
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-10-22,3,10813.97,9,0,21,24
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-25,2026-10-24,1,11870.28,8,1,28,17
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-09-10,45,17349.76,3,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-09-25,30,18033.1,1,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-10-04,21,17442.37,2,0,6,16
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-10-11,14,17799.82,3,0,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-10-18,7,17074.88,1,0,10,12
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-10-22,3,16565.42,3,0,13,9
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-25,2026-10-24,1,18050.18,6,0,19,3
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-09-13,45,7125.44,4,1,3,79
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-09-28,30,6368.09,7,0,10,72
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-10-07,21,7424.9,5,2,13,69
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-10-14,14,7696.49,7,2,18,64
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-10-21,7,6337.7,10,2,26,56
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-10-25,3,7022.98,15,1,40,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-28,2026-10-27,1,6781.03,10,4,46,36
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-09-13,45,8747.79,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-09-28,30,11796.69,1,0,2,43
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-10-07,21,9325.32,4,0,6,39
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-10-14,14,10395.5,11,1,16,29
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-10-21,7,11850.7,6,0,22,23
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-10-25,3,12983.81,6,1,27,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-28,2026-10-27,1,9311.37,12,0,39,6
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-09-13,45,15333.13,2,0,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-09-28,30,14556.48,1,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-10-07,21,15777.17,1,0,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-10-14,14,16046.82,4,1,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-10-21,7,14607.24,4,0,11,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-10-25,3,20612.82,3,0,14,8
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-28,2026-10-27,1,16584.64,2,0,16,6
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-09-16,45,8550.34,1,0,1,81
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-10-01,30,7395.2,2,1,2,80
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-10-10,21,8322.76,7,1,8,74
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-10-17,14,9316.54,7,2,13,69
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-10-24,7,8739.88,11,2,22,60
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-10-28,3,9184.28,16,2,36,46
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-10-31,2026-10-30,1,8451.32,10,0,46,36
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-09-16,45,11069.34,5,1,4,41
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-10-01,30,14513.01,1,0,5,40
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-10-10,21,10422.19,6,0,11,34
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-10-17,14,9869.35,4,1,14,31
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-10-24,7,10887.37,6,0,20,25
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-10-28,3,13168.62,11,2,29,16
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-10-31,2026-10-30,1,13967.07,5,0,34,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-09-16,45,17281.0,1,0,1,21
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-10-01,30,18066.39,2,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-10-10,21,21990.86,4,0,7,15
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-10-17,14,19853.51,2,1,8,14
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-10-24,7,21956.69,1,1,8,14
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-10-28,3,16982.18,1,0,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-10-31,2026-10-30,1,20646.45,2,0,11,11
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-09-19,45,5233.93,1,0,1,81
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-10-04,30,8185.66,1,1,1,81
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-10-13,21,7581.34,1,0,2,80
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-10-20,14,6168.93,12,3,11,71
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-10-27,7,6140.21,9,1,19,63
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-10-31,3,7773.76,9,0,28,54
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Standard,82,2026-11-03,2026-11-02,1,6182.22,18,2,44,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-09-19,45,9069.91,1,0,1,44
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-10-04,30,12023.53,4,2,3,42
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-10-13,21,9235.0,4,0,7,38
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-10-20,14,9652.2,4,0,11,34
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-10-27,7,10727.08,7,2,16,29
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-10-31,3,10733.48,3,0,19,26
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Deluxe,45,2026-11-03,2026-11-02,1,9251.99,8,0,27,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-09-19,45,14298.62,3,1,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-10-04,30,15446.11,1,1,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-10-13,21,16329.83,1,1,2,20
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-10-20,14,15919.7,1,0,3,19
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-10-27,7,18267.71,2,1,4,18
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-10-31,3,17240.74,5,0,9,13
+True,HTL-BLR-04,TechPark Executive,Bengaluru,Suite,22,2026-11-03,2026-11-02,1,14515.34,5,1,13,9
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-08-17,45,5808.59,1,0,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-09-01,30,6739.83,2,0,3,74
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-09-10,21,7103.84,6,1,8,69
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-09-17,14,7781.0,10,0,18,59
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-09-24,7,8263.41,10,1,27,50
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-09-28,3,6664.75,7,1,33,44
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-01,2026-09-30,1,7220.7,13,2,44,33
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-08-17,45,9669.67,1,0,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-09-01,30,13306.81,1,0,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-09-10,21,10990.03,2,0,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-09-17,14,10534.15,5,1,8,34
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-09-24,7,13697.97,3,0,11,31
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-09-28,3,13433.25,4,0,15,27
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-01,2026-09-30,1,12364.49,3,0,18,24
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-08-17,45,15216.42,1,1,0,21
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-09-01,30,15856.26,2,1,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-09-10,21,18098.2,2,1,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-09-17,14,16522.65,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-09-24,7,13561.76,5,0,8,13
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-09-28,3,19208.07,2,1,9,12
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-01,2026-09-30,1,23646.97,2,0,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-08-20,45,8069.12,6,0,6,71
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-09-04,30,10174.27,3,1,8,69
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-09-13,21,8393.64,6,1,13,64
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-09-20,14,9698.0,12,0,25,52
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-09-27,7,10243.52,2,0,27,50
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-10-01,3,8884.75,11,0,38,39
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-04,2026-10-03,1,8291.56,8,1,45,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-08-20,45,10544.2,4,0,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-09-04,30,13118.21,3,0,7,35
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-09-13,21,10297.79,2,0,9,33
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-09-20,14,12806.1,5,1,13,29
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-09-27,7,13295.53,8,0,21,21
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-10-01,3,14460.17,11,0,32,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-04,2026-10-03,1,13581.88,4,0,36,6
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-08-20,45,19953.52,1,1,0,21
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-09-04,30,15221.22,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-09-13,21,21581.92,2,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-09-20,14,19531.22,1,0,4,17
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-09-27,7,28054.5,1,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-10-01,3,22960.28,3,1,7,14
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-04,2026-10-03,1,21018.57,4,0,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-08-23,45,5574.07,1,1,0,77
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-09-07,30,8153.43,3,1,2,75
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-09-16,21,7399.3,2,1,3,74
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-09-23,14,6421.06,7,1,9,68
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-09-30,7,8006.03,14,2,21,56
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-10-04,3,8478.75,8,0,29,48
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-07,2026-10-06,1,7149.96,10,1,38,39
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-08-23,45,10978.54,2,0,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-09-07,30,9936.28,2,0,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-09-16,21,10897.87,3,1,6,36
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-09-23,14,11907.05,4,0,10,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-09-30,7,10077.58,8,1,17,25
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-10-04,3,10150.41,7,1,23,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-07,2026-10-06,1,10188.99,5,0,28,14
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-08-23,45,16521.09,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-09-07,30,18624.21,1,0,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-09-16,21,15442.85,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-09-23,14,17355.08,2,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-09-30,7,18220.25,4,0,9,12
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-10-04,3,20467.54,7,1,15,6
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-07,2026-10-06,1,15328.38,3,0,18,3
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-08-26,45,7569.6,1,0,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-09-10,30,8651.9,1,0,2,75
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-09-19,21,9222.85,3,0,5,72
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-09-26,14,7899.28,10,0,15,62
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-10-03,7,11317.96,10,0,25,52
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-10-07,3,10683.49,5,0,30,47
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-10,2026-10-09,1,10117.11,12,0,42,35
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-08-26,45,11462.06,1,0,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-09-10,30,12632.03,2,1,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-09-19,21,14914.64,4,0,6,36
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-09-26,14,13236.17,1,0,7,35
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-10-03,7,13090.95,8,0,15,27
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-10-07,3,15523.84,3,0,18,24
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-10,2026-10-09,1,13011.02,5,1,22,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-08-26,45,24065.5,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-09-10,30,20672.12,1,0,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-09-19,21,26125.91,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-09-26,14,18431.39,3,0,6,15
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-10-03,7,23530.84,3,0,9,12
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-10-07,3,19111.34,3,0,12,9
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-10,2026-10-09,1,21293.9,4,0,16,5
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-08-29,45,6508.94,1,0,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-09-13,30,9263.81,4,1,4,73
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-09-22,21,6247.58,5,0,9,68
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-09-29,14,7175.38,12,1,20,57
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-10-06,7,7774.33,12,0,32,45
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-10-10,3,8646.0,8,1,39,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-13,2026-10-12,1,10055.11,7,1,45,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-08-29,45,9138.34,3,0,3,39
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-09-13,30,12559.82,5,1,7,35
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-09-22,21,11425.17,3,0,10,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-09-29,14,13521.96,1,0,11,31
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-10-06,7,12090.48,4,0,15,27
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-10-10,3,12398.22,7,1,21,21
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-13,2026-10-12,1,14772.85,7,0,28,14
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-08-29,45,15859.2,3,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-09-13,30,16205.27,1,0,4,17
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-09-22,21,19299.68,2,0,6,15
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-09-29,14,15660.47,2,0,8,13
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-10-06,7,20313.9,1,0,9,12
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-10-10,3,17661.8,3,1,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-13,2026-10-12,1,19569.45,4,0,15,6
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-09-01,45,8057.02,1,0,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-09-16,30,9217.49,4,0,5,72
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-09-25,21,7309.57,3,1,7,70
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-10-02,14,8001.06,8,0,15,62
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-10-09,7,10669.94,6,0,21,56
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-10-13,3,9737.21,9,2,28,49
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-16,2026-10-15,1,10940.07,9,0,37,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-09-01,45,11135.36,1,0,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-09-16,30,11185.67,1,0,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-09-25,21,13944.79,3,1,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-10-02,14,13925.51,1,0,5,37
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-10-09,7,15514.64,5,1,9,33
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-10-13,3,11972.75,3,0,12,30
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-16,2026-10-15,1,13246.29,5,0,17,25
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-09-01,45,22504.46,3,1,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-09-16,30,20236.84,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-09-25,21,20232.24,1,0,4,17
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-10-02,14,20505.65,1,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-10-09,7,24163.32,3,0,8,13
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-10-13,3,25088.72,1,0,9,12
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-16,2026-10-15,1,21896.39,3,1,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-09-04,45,7634.12,3,1,2,75
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-09-19,30,6151.76,8,2,8,69
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-09-28,21,9760.95,1,0,9,68
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-10-05,14,8807.17,5,0,14,63
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-10-12,7,7743.85,3,0,17,60
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-10-16,3,8088.03,12,0,29,48
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-19,2026-10-18,1,8458.27,9,0,38,39
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-09-04,45,8138.11,1,0,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-09-19,30,10012.01,1,0,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-09-28,21,10772.56,5,1,6,36
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-10-05,14,9957.44,3,0,9,33
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-10-12,7,10327.28,4,0,13,29
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-10-16,3,10965.05,4,0,17,25
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-19,2026-10-18,1,10173.8,4,0,21,21
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-09-04,45,14464.51,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-09-19,30,13827.19,1,0,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-09-28,21,16696.81,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-10-05,14,18616.44,1,0,4,17
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-10-12,7,18436.78,2,1,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-10-16,3,23158.29,6,0,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-19,2026-10-18,1,18681.69,1,1,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-09-07,45,6391.5,3,0,3,74
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-09-22,30,9150.56,4,1,6,71
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-10-01,21,6695.63,4,1,9,68
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-10-08,14,8255.91,7,0,16,61
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-10-15,7,6989.72,11,1,26,51
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-10-19,3,6849.6,9,1,34,43
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-22,2026-10-21,1,9269.29,6,1,39,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-09-07,45,9506.93,3,0,3,39
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-09-22,30,9523.09,4,1,6,36
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-10-01,21,10633.59,5,0,11,31
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-10-08,14,11598.46,2,1,12,30
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-10-15,7,10762.62,6,1,17,25
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-10-19,3,10680.35,3,0,20,22
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-22,2026-10-21,1,12078.67,6,0,26,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-09-07,45,19248.06,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-09-22,30,16822.3,1,0,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-10-01,21,20149.94,1,1,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-10-08,14,14846.74,1,1,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-10-15,7,19171.32,3,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-10-19,3,20072.45,4,1,8,13
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-22,2026-10-21,1,17727.53,2,0,10,11
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-09-10,45,9778.19,2,0,2,75
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-09-25,30,8019.62,3,1,4,73
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-10-04,21,8561.23,6,2,8,69
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-10-11,14,10008.04,5,1,12,65
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-10-18,7,8413.22,12,1,23,54
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-10-22,3,9020.15,7,2,28,49
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-25,2026-10-24,1,11527.11,8,0,36,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-09-10,45,14487.33,1,0,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-09-25,30,12839.1,2,0,3,39
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-10-04,21,15510.86,1,0,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-10-11,14,10729.73,3,0,7,35
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-10-18,7,13942.57,2,0,9,33
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-10-22,3,18780.96,1,0,10,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-25,2026-10-24,1,17474.79,5,0,15,27
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-09-10,45,19646.51,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-09-25,30,16955.62,1,0,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-10-04,21,21256.46,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-10-11,14,21395.9,2,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-10-18,7,21299.52,2,0,7,14
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-10-22,3,24757.17,3,0,10,11
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-25,2026-10-24,1,23071.7,4,0,14,7
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-09-13,45,6312.29,1,0,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-09-28,30,6035.17,1,0,2,75
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-10-07,21,7435.86,8,1,9,68
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-10-14,14,5849.11,14,2,21,56
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-10-21,7,8165.12,4,1,24,53
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-10-25,3,7904.41,7,2,29,48
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-28,2026-10-27,1,9644.94,8,2,35,42
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-09-13,45,10719.68,1,0,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-09-28,30,12502.83,3,2,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-10-07,21,11349.47,3,0,5,37
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-10-14,14,10800.38,3,1,7,35
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-10-21,7,11580.91,7,0,14,28
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-10-25,3,10953.77,7,1,20,22
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-28,2026-10-27,1,13562.64,2,0,22,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-09-13,45,15168.67,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-09-28,30,18594.26,1,0,2,19
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-10-07,21,17081.29,1,0,3,18
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-10-14,14,17049.57,2,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-10-21,7,18568.47,1,0,6,15
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-10-25,3,21597.59,2,0,8,13
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-28,2026-10-27,1,21090.48,2,1,9,12
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-09-16,45,7760.75,1,0,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-10-01,30,6913.38,2,2,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-10-10,21,10314.79,8,1,8,69
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-10-17,14,9332.98,9,0,17,60
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-10-24,7,9822.53,7,1,23,54
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-10-28,3,9472.15,13,2,34,43
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-10-31,2026-10-30,1,9602.6,12,1,45,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-09-16,45,12681.21,1,1,0,42
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-10-01,30,15111.42,1,1,0,42
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-10-10,21,11382.61,3,2,1,41
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-10-17,14,14159.71,4,1,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-10-24,7,14482.95,4,0,8,34
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-10-28,3,15321.73,5,1,12,30
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-10-31,2026-10-30,1,12356.41,5,1,16,26
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-09-16,45,21462.88,1,1,0,21
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-10-01,30,27832.43,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-10-10,21,18709.24,3,0,4,17
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-10-17,14,18117.86,1,0,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-10-24,7,18864.16,2,0,7,14
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-10-28,3,20849.89,4,0,11,10
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-10-31,2026-10-30,1,23727.17,1,0,12,9
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-09-19,45,5510.27,2,1,1,76
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-10-04,30,6268.92,7,1,7,70
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-10-13,21,6241.14,2,1,8,69
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-10-20,14,8392.1,6,0,14,63
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-10-27,7,7821.98,9,1,22,55
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-10-31,3,7689.61,10,0,32,45
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Standard,77,2026-11-03,2026-11-02,1,7590.93,13,1,44,33
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-09-19,45,9986.81,2,2,0,42
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-10-04,30,10485.33,2,0,2,40
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-10-13,21,10550.92,2,0,4,38
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-10-20,14,10183.31,4,2,6,36
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-10-27,7,13535.9,4,0,10,32
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-10-31,3,14988.1,6,1,15,27
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Deluxe,42,2026-11-03,2026-11-02,1,10038.86,2,0,17,25
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-09-19,45,17654.6,1,0,1,20
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-10-04,30,21121.99,5,1,5,16
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-10-13,21,16398.68,1,0,6,15
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-10-20,14,17672.57,2,0,8,13
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-10-27,7,16066.62,3,1,10,11
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-10-31,3,18873.73,4,0,14,7
+True,HTL-GOI-05,Calangute Cove Resort,Goa,Suite,21,2026-11-03,2026-11-02,1,20130.18,6,0,20,1
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-08-17,45,4723.97,2,1,1,71
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-09-01,30,5776.33,2,0,3,69
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-09-10,21,5485.8,4,0,7,65
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-09-17,14,4492.74,8,1,14,58
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-09-24,7,6294.83,5,0,19,53
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-09-28,3,6380.69,9,2,26,46
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-01,2026-09-30,1,6329.79,12,0,38,34
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-08-17,45,6735.05,2,0,2,37
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-09-01,30,7297.12,1,1,2,37
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-09-10,21,7959.19,2,1,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-09-17,14,10684.62,3,0,6,33
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-09-24,7,7258.59,3,0,9,30
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-09-28,3,10216.33,2,0,11,28
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-01,2026-09-30,1,9667.78,6,1,16,23
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-08-17,45,11441.01,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-09-01,30,8709.23,1,1,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-09-10,21,13689.57,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-09-17,14,15158.28,4,1,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-09-24,7,14638.2,2,0,7,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-09-28,3,14296.98,3,0,10,10
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-01,2026-09-30,1,13042.12,5,0,15,5
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-08-20,45,5577.8,2,1,1,71
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-09-04,30,5543.87,4,1,4,68
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-09-13,21,6821.0,1,0,5,67
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-09-20,14,7378.89,8,1,12,60
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-09-27,7,7914.56,8,2,18,54
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-10-01,3,6217.29,15,1,32,40
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-04,2026-10-03,1,8022.15,7,0,39,33
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-08-20,45,9312.99,1,1,0,39
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-09-04,30,9014.63,1,1,0,39
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-09-13,21,8501.48,1,0,1,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-09-20,14,9393.71,5,1,5,34
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-09-27,7,9844.1,3,0,8,31
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-10-01,3,8729.74,7,0,15,24
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-04,2026-10-03,1,10788.61,4,1,18,21
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-08-20,45,17058.85,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-09-04,30,17669.85,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-09-13,21,15202.24,4,1,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-09-20,14,13608.07,1,1,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-09-27,7,16190.87,2,0,7,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-10-01,3,14046.76,2,0,9,11
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-04,2026-10-03,1,16451.42,1,0,10,10
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-08-23,45,6476.64,4,2,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-09-07,30,5491.42,3,0,5,67
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-09-16,21,6966.69,1,0,6,66
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-09-23,14,5092.53,5,0,11,61
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-09-30,7,6043.22,8,0,19,53
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-10-04,3,6050.56,10,0,29,43
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-07,2026-10-06,1,5136.54,9,0,38,34
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-08-23,45,8674.5,1,0,1,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-09-07,30,7746.17,5,0,6,33
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-09-16,21,8167.71,4,0,10,29
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-09-23,14,6995.45,4,0,14,25
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-09-30,7,8718.03,7,3,18,21
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-10-04,3,9666.0,4,0,22,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-07,2026-10-06,1,8829.41,2,0,24,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-08-23,45,11147.45,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-09-07,30,13498.68,2,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-09-16,21,12475.49,1,0,4,16
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-09-23,14,11817.05,2,0,6,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-09-30,7,13341.57,3,0,9,11
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-10-04,3,11492.32,5,0,14,6
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-07,2026-10-06,1,14790.03,4,0,18,2
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-08-26,45,6233.6,3,1,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-09-10,30,7798.23,6,3,5,67
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-09-19,21,7687.11,5,1,9,63
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-09-26,14,6631.63,7,0,16,56
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-10-03,7,9377.84,5,0,21,51
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-10-07,3,7114.66,11,1,31,41
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-10,2026-10-09,1,7178.43,3,0,34,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-08-26,45,9315.8,2,0,2,37
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-09-10,30,10261.03,2,2,2,37
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-09-19,21,7882.11,5,0,7,32
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-09-26,14,12321.75,4,0,11,28
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-10-03,7,10905.76,1,0,12,27
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-10-07,3,9193.35,4,0,16,23
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-10,2026-10-09,1,10431.66,4,1,19,20
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-08-26,45,16173.51,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-09-10,30,12309.37,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-09-19,21,18624.51,1,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-09-26,14,12994.81,1,0,4,16
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-10-03,7,22145.42,4,0,8,12
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-10-07,3,16855.04,2,1,9,11
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-10,2026-10-09,1,19440.39,1,0,10,10
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-08-29,45,6275.44,1,1,0,72
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-09-13,30,5210.23,2,0,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-09-22,21,6863.71,8,1,9,63
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-09-29,14,5540.13,2,0,11,61
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-10-06,7,8303.2,1,0,12,60
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-10-10,3,5857.12,9,1,20,52
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-13,2026-10-12,1,5844.96,12,1,31,41
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-08-29,45,6590.49,1,1,0,39
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-09-13,30,9258.73,2,1,1,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-09-22,21,7808.75,4,0,5,34
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-09-29,14,8629.52,5,1,9,30
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-10-06,7,7272.24,7,1,15,24
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-10-10,3,9327.88,3,0,18,21
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-13,2026-10-12,1,8412.16,3,0,21,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-08-29,45,9448.0,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-09-13,30,13275.5,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-09-22,21,11518.63,1,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-09-29,14,12812.33,2,0,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-10-06,7,14170.76,1,0,6,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-10-10,3,13252.62,4,0,10,10
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-13,2026-10-12,1,14638.14,7,1,16,4
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-09-01,45,6128.39,1,0,1,71
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-09-16,30,5572.05,6,1,6,66
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-09-25,21,5900.08,6,2,10,62
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-10-02,14,9200.91,3,2,11,61
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-10-09,7,6665.01,8,2,17,55
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-10-13,3,7188.98,6,1,22,50
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-16,2026-10-15,1,7937.77,11,0,33,39
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-09-01,45,9750.41,1,0,1,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-09-16,30,8602.93,7,2,6,33
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-09-25,21,9529.9,4,0,10,29
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-10-02,14,10474.42,1,0,11,28
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-10-09,7,9392.66,5,0,16,23
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-10-13,3,11050.08,4,0,20,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-16,2026-10-15,1,11134.46,2,0,22,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-09-01,45,13514.53,2,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-09-16,30,15853.12,1,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-09-25,21,14964.76,3,0,6,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-10-02,14,19331.04,1,0,7,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-10-09,7,15034.88,6,1,12,8
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-10-13,3,17645.02,2,0,14,6
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-16,2026-10-15,1,23039.74,1,0,15,5
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-09-04,45,4644.9,2,0,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-09-19,30,6158.31,2,1,3,69
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-09-28,21,5847.71,4,0,7,65
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-10-05,14,4900.25,8,1,14,58
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-10-12,7,5932.46,3,0,17,55
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-10-16,3,6250.37,10,0,27,45
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-19,2026-10-18,1,5883.83,15,2,40,32
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-09-04,45,6757.31,3,0,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-09-19,30,9956.86,1,1,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-09-28,21,9111.13,4,0,7,32
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-10-05,14,8220.77,4,2,9,30
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-10-12,7,8401.4,5,0,14,25
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-10-16,3,7761.33,6,0,20,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-19,2026-10-18,1,8115.52,2,1,21,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-09-04,45,11883.28,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-09-19,30,13957.03,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-09-28,21,16125.6,1,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-10-05,14,11698.51,2,0,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-10-12,7,15301.83,2,0,7,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-10-16,3,10494.38,3,0,10,10
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-19,2026-10-18,1,13282.86,1,0,11,9
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-09-07,45,5031.15,3,1,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-09-22,30,5143.91,4,1,5,67
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-10-01,21,4882.2,5,1,9,63
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-10-08,14,5679.65,3,0,12,60
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-10-15,7,4943.04,12,0,24,48
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-10-19,3,5410.53,6,1,29,43
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-22,2026-10-21,1,5294.73,8,0,37,35
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-09-07,45,7210.43,3,0,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-09-22,30,8293.76,1,1,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-10-01,21,8521.68,2,0,5,34
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-10-08,14,8671.92,6,1,10,29
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-10-15,7,6712.54,1,0,11,28
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-10-19,3,10063.3,4,1,14,25
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-22,2026-10-21,1,9239.28,4,0,18,21
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-09-07,45,9746.29,1,1,0,20
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-09-22,30,15060.83,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-10-01,21,11964.56,1,1,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-10-08,14,16019.77,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-10-15,7,15785.75,1,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-10-19,3,15732.4,1,0,4,16
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-22,2026-10-21,1,15715.34,2,0,6,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-09-10,45,7327.6,1,0,1,71
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-09-25,30,5639.02,9,2,8,64
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-10-04,21,7367.1,3,1,10,62
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-10-11,14,8693.35,4,1,13,59
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-10-18,7,5790.25,7,2,18,54
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-10-22,3,8503.22,5,1,22,50
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-25,2026-10-24,1,6570.74,8,2,28,44
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-09-10,45,8886.37,1,0,1,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-09-25,30,9854.72,3,1,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-10-04,21,8234.41,5,0,8,31
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-10-11,14,8685.25,3,0,11,28
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-10-18,7,10144.06,6,1,16,23
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-10-22,3,8754.51,5,0,21,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-25,2026-10-24,1,9187.86,5,0,26,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-09-10,45,15147.6,4,1,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-09-25,30,13723.23,1,0,4,16
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-10-04,21,17406.95,1,0,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-10-11,14,13410.2,2,0,7,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-10-18,7,17398.86,1,0,8,12
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-10-22,3,19714.04,1,0,9,11
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-25,2026-10-24,1,15629.96,2,0,11,9
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-09-13,45,4693.48,1,1,0,72
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-09-28,30,6168.36,5,3,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-10-07,21,5042.39,3,0,5,67
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-10-14,14,5505.85,11,0,16,56
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-10-21,7,6306.72,6,1,21,51
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-10-25,3,4924.82,6,0,27,45
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-28,2026-10-27,1,6616.77,5,1,31,41
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-09-13,45,7793.56,4,1,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-09-28,30,7970.11,1,0,4,35
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-10-07,21,8095.99,2,0,6,33
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-10-14,14,8785.16,2,0,8,31
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-10-21,7,11220.22,5,0,13,26
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-10-25,3,8068.11,3,0,16,23
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-28,2026-10-27,1,8556.3,11,2,25,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-09-13,45,10902.54,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-09-28,30,10670.66,3,0,4,16
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-10-07,21,14159.81,1,0,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-10-14,14,13791.42,1,0,6,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-10-21,7,12287.12,2,0,8,12
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-10-25,3,12677.18,2,0,10,10
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-28,2026-10-27,1,11795.9,3,0,13,7
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-09-16,45,6124.59,1,0,1,71
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-10-01,30,6004.24,4,1,4,68
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-10-10,21,7119.07,2,0,6,66
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-10-17,14,6730.08,5,0,11,61
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-10-24,7,7540.76,7,0,18,54
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-10-28,3,8285.35,4,0,22,50
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-10-31,2026-10-30,1,6494.4,13,1,34,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-09-16,45,7137.61,2,0,2,37
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-10-01,30,9547.59,1,0,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-10-10,21,10074.96,2,0,5,34
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-10-17,14,13668.44,4,0,9,30
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-10-24,7,11141.43,1,0,10,29
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-10-28,3,9207.08,2,0,12,27
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-10-31,2026-10-30,1,11853.33,3,1,14,25
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-09-16,45,13569.04,1,0,1,19
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-10-01,30,17112.1,1,0,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-10-10,21,17449.47,2,1,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-10-17,14,18509.79,1,0,4,16
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-10-24,7,15234.24,2,0,6,14
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-10-28,3,15926.22,4,1,9,11
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-10-31,2026-10-30,1,16778.55,4,0,13,7
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-09-19,45,5269.73,2,0,2,70
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-10-04,30,5344.96,3,1,4,68
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-10-13,21,5580.09,4,0,8,64
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-10-20,14,7728.58,2,1,9,63
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-10-27,7,6171.44,2,0,11,61
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-10-31,3,6067.22,8,1,18,54
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Standard,72,2026-11-03,2026-11-02,1,5792.26,9,0,27,45
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-09-19,45,5511.37,1,0,1,38
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-10-04,30,8311.28,2,0,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-10-13,21,7905.56,1,1,3,36
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-10-20,14,8177.33,3,0,6,33
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-10-27,7,7287.14,5,0,11,28
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-10-31,3,8713.68,6,0,17,22
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Deluxe,39,2026-11-03,2026-11-02,1,8332.11,14,0,31,8
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-09-19,45,13466.02,3,1,2,18
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-10-04,30,12338.97,1,0,3,17
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-10-13,21,11974.06,2,0,5,15
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-10-20,14,11699.42,2,0,7,13
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-10-27,7,13395.36,1,0,8,12
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-10-31,3,15707.26,1,0,9,11
+True,HTL-HYD-06,Banjara Heritage Inn,Hyderabad,Suite,20,2026-11-03,2026-11-02,1,15579.94,2,0,11,9

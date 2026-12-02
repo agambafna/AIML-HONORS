@@ -1,0 +1,24 @@
+{
+  "train_size": 2772,
+  "test_size": 924,
+  "glm_metrics": {
+    "log_mae": 0.129,
+    "log_mse": 0.0267,
+    "log_rmse": 0.1633,
+    "log_r2": 0.9066,
+    "count_mae": 3.5422,
+    "count_mse": 28.7353,
+    "count_rmse": 5.3605,
+    "count_r2": 0.8748
+  },
+  "ridge_metrics": {
+    "log_mae": 0.1371,
+    "log_mse": 0.0303,
+    "log_rmse": 0.174,
+    "log_r2": 0.8941,
+    "count_mae": 3.6902,
+    "count_mse": 29.3999,
+    "count_rmse": 5.4222,
+    "count_r2": 0.8719
+  }
+}

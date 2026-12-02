@@ -1,0 +1,6 @@
+model,task,metric,value
+FastAI,classification,Accuracy,0.6542
+FastAI,classification,Precision,0.6829
+FastAI,classification,Recall,0.6562
+FastAI,classification,F1,0.6693
+FastAI,classification,ROC_AUC,0.7397

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dynamic-revenue-management"
+version = "1.0.0"
+description = "Dynamic Airline & Hospitality Revenue Management and Price Elasticity System (Assignment 15)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "CSE (Honors in AIML) Student, Ramdeobaba University, Nagpur" }
+]
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "statsmodels",
+    "patsy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "h5py",
+    "numba",
+]
+
+[project.optional-dependencies]
+bigdata = ["pyspark"]
+deeplearning = ["tensorflow", "torch", "fastai"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"

@@ -1,0 +1,7 @@
+route,total_searches,total_bookings,total_cancellations,avg_searched_fare,avg_search_frequency,conversion_rate_pct
+DEL-BOM,2756,772,386,8901.23,7.93,28.01
+NAG-BOM,2079,632,339,6949.69,8.03,30.4
+NAG-DEL,1092,340,167,7834.28,8.08,31.14
+BLR-DEL,973,332,152,9502.79,7.77,34.12
+BOM-GOI,693,201,110,5862.43,7.82,29.0
+HYD-BLR,407,123,63,5716.01,7.9,30.22

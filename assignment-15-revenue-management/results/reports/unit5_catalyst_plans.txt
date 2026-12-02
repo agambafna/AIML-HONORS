@@ -1,0 +1,260 @@
+=== UNIT V: PYSPARK CATALYST QUERY PLAN COMPARISON ===
+
+Row Counts -> Baseline: 8000, AQE: 8000, Salted: 8000
+
+--- 1. BASELINE SKEWED ROUTE JOIN (AQE=false, Broadcast=-1 -> SortMergeJoin) ---
+== Physical Plan ==
+* Project (12)
++- * SortMergeJoin Inner (11)
+   :- * Sort (4)
+   :  +- Exchange (3)
+   :     +- * Filter (2)
+   :        +- Scan csv  (1)
+   +- * Sort (10)
+      +- * HashAggregate (9)
+         +- Exchange (8)
+            +- * HashAggregate (7)
+               +- * Filter (6)
+                  +- Scan csv  (5)
+
+
+(1) Scan csv 
+Output [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/AIML/assignment-15-revenue-management/data/synthetic/clickstream_searches.csv]
+PushedFilters: [IsNotNull(route)]
+ReadSchema: struct<is_synthetic:boolean,session_id:string,customer_id:string,search_timestamp:timestamp,route:string,cabin:string,days_left:int,fare:double,search_frequency:int,inventory:int,historical_bookings:int,customer_booking_history:int,booking_demand:double,is_cancelled:int>
+
+(2) Filter [codegen id : 1]
+Input [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Condition : isnotnull(route#21)
+
+(3) Exchange
+Input [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Arguments: hashpartitioning(route#21, 8), ENSURE_REQUIREMENTS, [plan_id=813]
+
+(4) Sort [codegen id : 2]
+Input [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Arguments: [route#21 ASC NULLS FIRST], false, 0
+
+(5) Scan csv 
+Output [3]: [booking_id#99, route#102, fare#104]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/AIML/assignment-15-revenue-management/data/synthetic/booking_logs.csv]
+PushedFilters: [IsNotNull(route)]
+ReadSchema: struct<booking_id:string,route:string,fare:double>
+
+(6) Filter [codegen id : 3]
+Input [3]: [booking_id#99, route#102, fare#104]
+Condition : isnotnull(route#102)
+
+(7) HashAggregate [codegen id : 3]
+Input [3]: [booking_id#99, route#102, fare#104]
+Keys [1]: [route#102]
+Functions [2]: [partial_count(booking_id#99), partial_avg(fare#104)]
+Aggregate Attributes [3]: [count#425L, sum#426, count#427L]
+Results [4]: [route#102, count#428L, sum#429, count#430L]
+
+(8) Exchange
+Input [4]: [route#102, count#428L, sum#429, count#430L]
+Arguments: hashpartitioning(route#102, 8), ENSURE_REQUIREMENTS, [plan_id=822]
+
+(9) HashAggregate [codegen id : 4]
+Input [4]: [route#102, count#428L, sum#429, count#430L]
+Keys [1]: [route#102]
+Functions [2]: [count(booking_id#99), avg(fare#104)]
+Aggregate Attributes [2]: [count(booking_id#99)#422L, avg(fare#104)#423]
+Results [3]: [route#102, count(booking_id#99)#422L AS route_booking_cnt#411L, round(avg(fare#104)#423, 2) AS route_avg_booked_fare#412]
+
+(10) Sort [codegen id : 4]
+Input [3]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412]
+Arguments: [route#102 ASC NULLS FIRST], false, 0
+
+(11) SortMergeJoin [codegen id : 5]
+Left keys [1]: [route#21]
+Right keys [1]: [route#102]
+Join type: Inner
+Join condition: None
+
+(12) Project [codegen id : 5]
+Output [16]: [route#21, is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, route_booking_cnt#411L, route_avg_booked_fare#412]
+Input [17]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, route#102, route_booking_cnt#411L, route_avg_booked_fare#412]
+
+--- 2. AQE + SKEW JOIN ENABLED (AQE=true, Broadcast=10MB -> AdaptiveSparkPlan / BroadcastHashJoin) ---
+== Physical Plan ==
+AdaptiveSparkPlan (12)
++- Project (11)
+   +- BroadcastHashJoin Inner BuildRight (10)
+      :- Exchange (3)
+      :  +- Filter (2)
+      :     +- Scan csv  (1)
+      +- BroadcastExchange (9)
+         +- HashAggregate (8)
+            +- Exchange (7)
+               +- HashAggregate (6)
+                  +- Filter (5)
+                     +- Scan csv  (4)
+
+
+(1) Scan csv 
+Output [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/AIML/assignment-15-revenue-management/data/synthetic/clickstream_searches.csv]
+PushedFilters: [IsNotNull(route)]
+ReadSchema: struct<is_synthetic:boolean,session_id:string,customer_id:string,search_timestamp:timestamp,route:string,cabin:string,days_left:int,fare:double,search_frequency:int,inventory:int,historical_bookings:int,customer_booking_history:int,booking_demand:double,is_cancelled:int>
+
+(2) Filter
+Input [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Condition : isnotnull(route#21)
+
+(3) Exchange
+Input [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Arguments: hashpartitioning(route#21, 6), REPARTITION_BY_NUM, [plan_id=1001]
+
+(4) Scan csv 
+Output [3]: [booking_id#99, route#102, fare#104]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/AIML/assignment-15-revenue-management/data/synthetic/booking_logs.csv]
+PushedFilters: [IsNotNull(route)]
+ReadSchema: struct<booking_id:string,route:string,fare:double>
+
+(5) Filter
+Input [3]: [booking_id#99, route#102, fare#104]
+Condition : isnotnull(route#102)
+
+(6) HashAggregate
+Input [3]: [booking_id#99, route#102, fare#104]
+Keys [1]: [route#102]
+Functions [2]: [partial_count(booking_id#99), partial_avg(fare#104)]
+Aggregate Attributes [3]: [count#425L, sum#426, count#427L]
+Results [4]: [route#102, count#428L, sum#429, count#430L]
+
+(7) Exchange
+Input [4]: [route#102, count#428L, sum#429, count#430L]
+Arguments: hashpartitioning(route#102, 8), ENSURE_REQUIREMENTS, [plan_id=1006]
+
+(8) HashAggregate
+Input [4]: [route#102, count#428L, sum#429, count#430L]
+Keys [1]: [route#102]
+Functions [2]: [count(booking_id#99), avg(fare#104)]
+Aggregate Attributes [2]: [count(booking_id#99)#422L, avg(fare#104)#423]
+Results [3]: [route#102, count(booking_id#99)#422L AS route_booking_cnt#411L, round(avg(fare#104)#423, 2) AS route_avg_booked_fare#412]
+
+(9) BroadcastExchange
+Input [3]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412]
+Arguments: HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=1009]
+
+(10) BroadcastHashJoin
+Left keys [1]: [route#21]
+Right keys [1]: [route#102]
+Join type: Inner
+Join condition: None
+
+(11) Project
+Output [16]: [route#21, is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, route_booking_cnt#411L, route_avg_booked_fare#412]
+Input [17]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, route#102, route_booking_cnt#411L, route_avg_booked_fare#412]
+
+(12) AdaptiveSparkPlan
+Output [16]: [route#21, is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, route_booking_cnt#411L, route_avg_booked_fare#412]
+Arguments: isFinalPlan=false
+
+--- 3. EXPLICIT KEY SALTING + REPARTITION (4 salt buckets on skewed route keys) ---
+== Physical Plan ==
+AdaptiveSparkPlan (16)
++- Project (15)
+   +- SortMergeJoin Inner (14)
+      :- Sort (5)
+      :  +- Exchange (4)
+      :     +- Project (3)
+      :        +- Project (2)
+      :           +- Scan csv  (1)
+      +- Sort (13)
+         +- Exchange (12)
+            +- Project (11)
+               +- Generate (10)
+                  +- HashAggregate (9)
+                     +- Exchange (8)
+                        +- HashAggregate (7)
+                           +- Scan csv  (6)
+
+
+(1) Scan csv 
+Output [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/AIML/assignment-15-revenue-management/data/synthetic/clickstream_searches.csv]
+ReadSchema: struct<is_synthetic:boolean,session_id:string,customer_id:string,search_timestamp:timestamp,route:string,cabin:string,days_left:int,fare:double,search_frequency:int,inventory:int,historical_bookings:int,customer_booking_history:int,booking_demand:double,is_cancelled:int>
+
+(2) Project
+Output [15]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, cast(FLOOR((rand(42) * 4.0)) as int) AS salt#478]
+Input [14]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30]
+
+(3) Project
+Output [16]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478, concat_ws(_, route#21, cast(salt#478 as string)) AS salted_route#479]
+Input [15]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478]
+
+(4) Exchange
+Input [16]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478, salted_route#479]
+Arguments: hashpartitioning(salted_route#479, 8), REPARTITION_BY_NUM, [plan_id=1274]
+
+(5) Sort
+Input [16]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478, salted_route#479]
+Arguments: [salted_route#479 ASC NULLS FIRST], false, 0
+
+(6) Scan csv 
+Output [3]: [booking_id#99, route#102, fare#104]
+Batched: false
+Location: InMemoryFileIndex [file:/D:/AIML/assignment-15-revenue-management/data/synthetic/booking_logs.csv]
+ReadSchema: struct<booking_id:string,route:string,fare:double>
+
+(7) HashAggregate
+Input [3]: [booking_id#99, route#102, fare#104]
+Keys [1]: [route#102]
+Functions [2]: [partial_count(booking_id#99), partial_avg(fare#104)]
+Aggregate Attributes [3]: [count#425L, sum#426, count#427L]
+Results [4]: [route#102, count#428L, sum#429, count#430L]
+
+(8) Exchange
+Input [4]: [route#102, count#428L, sum#429, count#430L]
+Arguments: hashpartitioning(route#102, 8), ENSURE_REQUIREMENTS, [plan_id=1284]
+
+(9) HashAggregate
+Input [4]: [route#102, count#428L, sum#429, count#430L]
+Keys [1]: [route#102]
+Functions [2]: [count(booking_id#99), avg(fare#104)]
+Aggregate Attributes [2]: [count(booking_id#99)#422L, avg(fare#104)#423]
+Results [3]: [route#102, count(booking_id#99)#422L AS route_booking_cnt#411L, round(avg(fare#104)#423, 2) AS route_avg_booked_fare#412]
+
+(10) Generate
+Input [3]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412]
+Arguments: explode([0,1,2,3]), [route#102, route_booking_cnt#411L, route_avg_booked_fare#412], false, [salt#481]
+
+(11) Project
+Output [5]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481, concat_ws(_, route#102, cast(salt#481 as string)) AS salted_route#482]
+Input [4]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481]
+
+(12) Exchange
+Input [5]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481, salted_route#482]
+Arguments: hashpartitioning(salted_route#482, 8), REPARTITION_BY_NUM, [plan_id=1288]
+
+(13) Sort
+Input [5]: [route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481, salted_route#482]
+Arguments: [salted_route#482 ASC NULLS FIRST], false, 0
+
+(14) SortMergeJoin
+Left keys [1]: [salted_route#479]
+Right keys [1]: [salted_route#482]
+Join type: Inner
+Join condition: None
+
+(15) Project
+Output [20]: [salted_route#479, is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478, route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481]
+Input [21]: [is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478, salted_route#479, route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481, salted_route#482]
+
+(16) AdaptiveSparkPlan
+Output [20]: [salted_route#479, is_synthetic#17, session_id#18, customer_id#19, search_timestamp#20, route#21, cabin#22, days_left#23, fare#24, search_frequency#25, inventory#26, historical_bookings#27, customer_booking_history#28, booking_demand#29, is_cancelled#30, salt#478, route#102, route_booking_cnt#411L, route_avg_booked_fare#412, salt#481]
+Arguments: isFinalPlan=false
+
+--- SUMMARY OF WHAT CHANGED ---
+1) Baseline forces SortMergeJoin with hash partitioning directly on 'route', concentrating DEL-BOM & NAG-BOM.
+2) Enabling Catalyst AQE and broadcast threshold allows Spark to switch the small route aggregate to BroadcastHashJoin, eliminating shuffle skew on the large clickstream side.
+3) When broadcast is disabled, explicit salting distributes hot route keys across 4 sub-partitions while preserving exact join row counts.
