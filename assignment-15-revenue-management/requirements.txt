@@ -1,0 +1,28 @@
+# Core data science, statistics, optimization, and visualization (Python 3.15 verified)
+numpy>=2.5.0
+pandas>=3.1.0
+scipy>=1.18.0
+statsmodels>=0.15.0
+patsy>=1.0.3
+scikit-learn>=1.9.0
+matplotlib>=3.11.0
+seaborn>=0.13.2
+numba>=0.68.0
+pytest>=9.0.0
+
+# Deep Learning & Big Data (Python 3.15 verified)
+torch>=2.15.0
+fastai>=2.8.12
+pyspark>=4.3.0
+
+# Standalone Keras 3 (runs with KERAS_BACKEND=torch; on Python 3.15 Windows where h5py
+# lacks a cp315 wheel/hdf5.dll, install absl-py namex optree ml-dtypes then keras --no-deps)
+absl-py>=2.5.0
+namex>=0.1.0
+optree>=0.20.0
+ml-dtypes>=0.7.0
+# keras>=3.15.0
+
+# Optional / ABI-blocked on Windows Python 3.15 (missing prebuilt cp315 wheels or hdf5.dll)
+# h5py>=3.16.0
+# tensorflow>=2.18.0

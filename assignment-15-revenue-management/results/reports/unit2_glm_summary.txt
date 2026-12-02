@@ -1,0 +1,45 @@
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:       np.log(bookings)   No. Observations:                 3696
+Model:                            GLM   Df Residuals:                     3666
+Model Family:                Gaussian   Df Model:                           29
+Link Function:               Identity   Scale:                        0.029076
+Method:                          IRLS   Log-Likelihood:                 1308.6
+Date:                Wed, 02 Dec 2026   Deviance:                       106.59
+Time:                        23:06:04   Pearson chi2:                     107.
+No. Iterations:                     3   Pseudo R-squ. (CS):             0.9999
+Covariance Type:            nonrobust                                         
+===================================================================================================================================
+                                                                      coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------------------------------
+Intercept                                                           8.7946      0.392     22.419      0.000       8.026       9.564
+C(cabin)[T.Economy]                                                 4.9023      0.453     10.817      0.000       4.014       5.791
+C(cabin)[T.Premium Economy]                                         3.0992      0.712      4.353      0.000       1.704       4.494
+np.log(fare)                                                       -0.5576      0.040    -13.828      0.000      -0.637      -0.479
+np.log(fare):C(cabin)[T.Economy]                                   -0.6061      0.048    -12.610      0.000      -0.700      -0.512
+np.log(fare):C(cabin)[T.Premium Economy]                           -0.3558      0.076     -4.668      0.000      -0.505      -0.206
+bs(days_left, df=4)[0]                                              0.6216      0.723      0.860      0.390      -0.796       2.039
+bs(days_left, df=4)[1]                                             -1.3007      1.259     -1.033      0.301      -3.767       1.166
+bs(days_left, df=4)[2]                                              0.2188      1.473      0.149      0.882      -2.668       3.106
+bs(days_left, df=4)[3]                                              1.0464      0.686      1.525      0.127      -0.299       2.391
+C(cabin)[T.Economy]:bs(days_left, df=4)[0]                         -0.0931      0.831     -0.112      0.911      -1.721       1.535
+C(cabin)[T.Premium Economy]:bs(days_left, df=4)[0]                 -0.3101      1.275     -0.243      0.808      -2.808       2.188
+C(cabin)[T.Economy]:bs(days_left, df=4)[1]                          1.9199      1.429      1.344      0.179      -0.880       4.720
+C(cabin)[T.Premium Economy]:bs(days_left, df=4)[1]                  1.1278      2.099      0.537      0.591      -2.985       5.241
+C(cabin)[T.Economy]:bs(days_left, df=4)[2]                          2.7864      1.660      1.678      0.093      -0.467       6.040
+C(cabin)[T.Premium Economy]:bs(days_left, df=4)[2]                  1.2136      2.459      0.494      0.622      -3.606       6.033
+C(cabin)[T.Economy]:bs(days_left, df=4)[3]                          2.1935      0.775      2.830      0.005       0.674       3.713
+C(cabin)[T.Premium Economy]:bs(days_left, df=4)[3]                  1.0279      1.221      0.842      0.400      -1.365       3.421
+np.log(fare):bs(days_left, df=4)[0]                                -0.0728      0.075     -0.976      0.329      -0.219       0.073
+np.log(fare):bs(days_left, df=4)[1]                                 0.0559      0.131      0.428      0.669      -0.200       0.312
+np.log(fare):bs(days_left, df=4)[2]                                -0.1215      0.154     -0.791      0.429      -0.423       0.180
+np.log(fare):bs(days_left, df=4)[3]                                -0.2237      0.072     -3.120      0.002      -0.364      -0.083
+np.log(fare):C(cabin)[T.Economy]:bs(days_left, df=4)[0]             0.0021      0.088      0.024      0.981      -0.171       0.175
+np.log(fare):C(cabin)[T.Premium Economy]:bs(days_left, df=4)[0]     0.0279      0.137      0.204      0.838      -0.240       0.296
+np.log(fare):C(cabin)[T.Economy]:bs(days_left, df=4)[1]            -0.2097      0.153     -1.374      0.170      -0.509       0.089
+np.log(fare):C(cabin)[T.Premium Economy]:bs(days_left, df=4)[1]    -0.1199      0.226     -0.530      0.596      -0.564       0.324
+np.log(fare):C(cabin)[T.Economy]:bs(days_left, df=4)[2]            -0.3442      0.178     -1.930      0.054      -0.694       0.005
+np.log(fare):C(cabin)[T.Premium Economy]:bs(days_left, df=4)[2]    -0.1472      0.267     -0.551      0.581      -0.670       0.376
+np.log(fare):C(cabin)[T.Economy]:bs(days_left, df=4)[3]            -0.2849      0.083     -3.422      0.001      -0.448      -0.122
+np.log(fare):C(cabin)[T.Premium Economy]:bs(days_left, df=4)[3]    -0.1295      0.133     -0.972      0.331      -0.390       0.131
+===================================================================================================================================

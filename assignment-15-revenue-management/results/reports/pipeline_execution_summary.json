@@ -1,0 +1,283 @@
+{
+  "unit1": {
+    "airline_parse": {
+      "source_path": "D:\\AIML\\assignment-15-revenue-management\\data\\raw\\airline_reservations.csv",
+      "total_rows_read": 180,
+      "valid_rows": 180,
+      "missing_fields_repaired": 10,
+      "rejected_rows": 0,
+      "notes": [
+        "Filled 5 missing passenger email(s) with placeholder.",
+        "Imputed 5 missing fare value(s) using cabin median."
+      ]
+    },
+    "hotel_parse": {
+      "source_path": "D:\\AIML\\assignment-15-revenue-management\\data\\raw\\hotel_reservations.json",
+      "total_rows_read": 120,
+      "valid_rows": 120,
+      "missing_fields_repaired": 9,
+      "rejected_rows": 0,
+      "notes": [
+        "Imputed 4 missing room_price value(s) by room_type median."
+      ]
+    },
+    "exported_files": {
+      "airline_processed_csv": "D:\\AIML\\assignment-15-revenue-management\\data\\processed\\processed_airline_reservations.csv",
+      "hotel_processed_json": "D:\\AIML\\assignment-15-revenue-management\\data\\processed\\processed_hotel_reservations.json"
+    },
+    "overbooking_demo": {
+      "flight_id": "RM-114",
+      "max_allowable_cap": 194,
+      "valid_booking_accepted": true,
+      "valid_status": "CONFIRMED",
+      "invalid_booking_caught": true,
+      "exception_message": "Overbooking limit exceeded for 'RM-114': requested 186 unit(s), already booked 13, physical capacity 180, max allowed with overbooking 194 (only 181 unit(s) remaining)."
+    },
+    "portfolio_summary": {
+      "inventory_count": 141,
+      "total_physical_capacity": 13190,
+      "total_booked_units": 387,
+      "portfolio_occupancy_pct": 2.93,
+      "total_revenue": 3945761.66,
+      "confirmed_reservations": 290,
+      "cancelled_reservations": 11,
+      "overbooking_rejections": 0,
+      "sample_descriptions": [
+        "Flight RM-114 (NAG-BOM on 2026-10-22): 13/180 seats booked [overbook cap 194], load=7.2%",
+        "Flight RM-109 (NAG-BOM on 2026-10-03): 5/180 seats booked [overbook cap 194], load=2.8%",
+        "Flight RM-105 (NAG-DEL on 2026-10-18): 8/150 seats booked [overbook cap 162], load=5.3%",
+        "Flight RM-139 (BOM-GOI on 2026-10-27): 4/180 seats booked [overbook cap 194], load=2.2%",
+        "Flight RM-121 (DEL-BOM on 2026-10-19): 13/180 seats booked [overbook cap 194], load=7.2%"
+      ]
+    },
+    "aligned_rows": 180
+  },
+  "unit2": {
+    "n_observations": 3696,
+    "n_invalid_filtered": 0,
+    "mean_elasticity_by_cabin": {
+      "Business": -0.62,
+      "Economy": -1.345,
+      "Premium Economy": -1.023
+    },
+    "glm_metrics": {
+      "log_mae": 0.129,
+      "log_mse": 0.0267,
+      "log_rmse": 0.1633,
+      "log_r2": 0.9066,
+      "count_mae": 3.5422,
+      "count_mse": 28.7353,
+      "count_rmse": 5.3605,
+      "count_r2": 0.8748
+    },
+    "ridge_metrics": {
+      "log_mae": 0.1371,
+      "log_mse": 0.0303,
+      "log_rmse": 0.174,
+      "log_r2": 0.8941,
+      "count_mae": 3.6902,
+      "count_mse": 29.3999,
+      "count_rmse": 5.4222,
+      "count_r2": 0.8719
+    },
+    "saved_files": {
+      "coefficients_csv": "D:\\AIML\\assignment-15-revenue-management\\results\\metrics\\unit2_glm_coefficients.csv",
+      "elasticity_grid_csv": "D:\\AIML\\assignment-15-revenue-management\\results\\metrics\\unit2_elasticity_grid.csv",
+      "glm_summary_txt": "D:\\AIML\\assignment-15-revenue-management\\results\\reports\\unit2_glm_summary.txt",
+      "metrics_json": "D:\\AIML\\assignment-15-revenue-management\\results\\metrics\\unit2_validation_metrics.json",
+      "predictions_csv": "D:\\AIML\\assignment-15-revenue-management\\results\\metrics\\unit2_demand_predictions.csv"
+    }
+  },
+  "unit3": {
+    "stride_source_shape": [
+      48,
+      11
+    ],
+    "stride_window_shape": [
+      48,
+      9,
+      3
+    ],
+    "emsr_summary_csv": "D:\\AIML\\assignment-15-revenue-management\\results\\metrics\\unit3_emsr_b_summary.csv",
+    "bid_tensor_shape": [
+      12,
+      7,
+      11,
+      5
+    ],
+    "bid_acceptance_rate": 0.2052,
+    "numba_benchmark": {
+      "numba_available": true,
+      "n_elements": 200000,
+      "baseline_python_sec": 0.316576,
+      "numpy_vectorized_sec": 0.013573,
+      "numba_warmup_compile_sec": 0.000156,
+      "numba_vectorize_sec": 0.006719,
+      "speedup_vs_python_baseline": 47.12,
+      "speedup_vs_numpy": 2.02,
+      "max_abs_diff": 0.0,
+      "results_match": true
+    }
+  },
+  "unit4": {
+    "structured_array": {
+      "record_count": 3696,
+      "itemsize_bytes": 244,
+      "total_bytes": 901824,
+      "total_revenue": 826866523.91,
+      "late_economy_records": 960,
+      "late_economy_avg_fare": 6099.72,
+      "earliest_sorted_days_left": 1,
+      "route_revenues": {
+        "BLR-DEL": 137201491.74,
+        "BOM-GOI": 138710488.11,
+        "DEL-BOM": 150746802.39,
+        "HYD-BLR": 135259840.25,
+        "NAG-BOM": 136440225.64,
+        "NAG-DEL": 128507675.78
+      }
+    },
+    "memmap": {
+      "memmap_path": "D:\\AIML\\assignment-15-revenue-management\\data\\processed\\booking_snapshots.memmap",
+      "shape": [
+        3696,
+        8
+      ],
+      "dtype": "float64",
+      "columns": [
+        "days_left",
+        "aircraft_capacity",
+        "cabin_capacity",
+        "fare",
+        "bookings",
+        "cumulative_bookings",
+        "available_seats",
+        "historical_booking_pace"
+      ],
+      "size_bytes": 236544,
+      "chunks_processed": 8,
+      "total_bookings": 107260,
+      "total_revenue": 826866523.91,
+      "preview_shape": [
+        10,
+        8
+      ],
+      "preview_sample": [
+        [
+          60.0,
+          210.0,
+          25.0,
+          18093.69,
+          9.0,
+          9.0,
+          16.0,
+          10.06
+        ],
+        [
+          45.0,
+          210.0,
+          25.0,
+          10513.61,
+          12.0,
+          21.0,
+          4.0,
+          21.31
+        ],
+        [
+          30.0,
+          210.0,
+          25.0,
+          17828.02,
+          12.0,
+          33.0,
+          0.0,
+          31.31
+        ]
+      ]
+    },
+    "hdf5": {
+      "available": false,
+      "reason": "Neither h5py nor PyTables (tables) is installed in this environment; cannot write HDF5 files."
+    },
+    "simulator": {
+      "numba_parallel_available": true,
+      "assets_simulated": 5208,
+      "flight_assets": 3696,
+      "hotel_assets": 1512,
+      "warmup_sec": 2.44267,
+      "execution_sec": 0.002899,
+      "total_baseline_revenue": 261789351.45,
+      "total_dynamic_revenue": 304181215.26,
+      "overall_revenue_lift_pct": 16.19,
+      "results_csv": "D:\\AIML\\assignment-15-revenue-management\\results\\metrics\\unit4_simulator_results.csv"
+    }
+  },
+  "unit5": {
+    "spark": {
+      "available": true,
+      "clickstream_rows": 8000,
+      "flight_search_rows": 8000,
+      "hotel_search_rows": 1500,
+      "booking_rows": 2400,
+      "cancellation_rows": 1217,
+      "catalyst_plan_report": "D:\\AIML\\assignment-15-revenue-management\\results\\reports\\unit5_catalyst_plans.txt",
+      "join_counts_match": true
+    },
+    "keras": {
+      "available": true,
+      "model_name": "Keras",
+      "backend": "keras3-torch",
+      "epochs": 25,
+      "final_train_loss": 13.3852,
+      "final_val_loss": 6.7079,
+      "regression_metrics": {
+        "MAE": 1.2016,
+        "RMSE": 1.4999,
+        "R2": 0.8651
+      },
+      "classification_metrics": {
+        "Accuracy": 0.7087,
+        "Precision": 0.694,
+        "Recall": 0.7734,
+        "F1": 0.7316,
+        "ROC_AUC": 0.7825
+      },
+      "save_format": "json+npz (h5py unavailable)",
+      "model_path": "D:\\AIML\\assignment-15-revenue-management\\models\\keras_multitask_architecture.json + D:\\AIML\\assignment-15-revenue-management\\models\\keras_multitask_weights.npz"
+    },
+    "pytorch": {
+      "available": true,
+      "model_name": "PyTorch",
+      "epochs": 25,
+      "final_train_loss": 9.892,
+      "final_val_loss": 4.4887,
+      "regression_metrics": {
+        "MAE": 1.1392,
+        "RMSE": 1.4319,
+        "R2": 0.877
+      },
+      "classification_metrics": {
+        "Accuracy": 0.6869,
+        "Precision": 0.6636,
+        "Recall": 0.7905,
+        "F1": 0.7215,
+        "ROC_AUC": 0.7662
+      },
+      "model_path": "D:\\AIML\\assignment-15-revenue-management\\models\\pytorch_multitask_revenue.pt"
+    },
+    "fastai": {
+      "available": true,
+      "model_name": "FastAI",
+      "epochs": 5,
+      "classification_metrics": {
+        "Accuracy": 0.6913,
+        "Precision": 0.7287,
+        "Recall": 0.6706,
+        "F1": 0.6984,
+        "ROC_AUC": 0.7661
+      },
+      "regression_metrics": {}
+    },
+    "comparison_rows": 21
+  }
+}

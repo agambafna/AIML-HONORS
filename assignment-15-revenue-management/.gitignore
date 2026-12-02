@@ -1,0 +1,43 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Oversized binary / checkpoint / log artifacts
+data/raw/*.bin
+data/processed/*.dat
+data/processed/*.memmap
+data/processed/*.h5
+data/processed/*.hdf5
+models/*.keras
+models/*.h5
+models/*.pt
+models/*.pth
+models/*.pkl
+models/*.npz
+models/*.json
+results/spark_logs/
+results/.mplconfig/
+spark-warehouse/
+metastore_db/
+derby.log
